@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>U.S. Municipal Home Permit Rules Atlas — 47 Flagship .gov Overlays Across 26 States</title>
+    <meta
+      name="description"
+      content="Zero-dependency, zero-cookie explorer of 47 published flagship municipal .gov residential permit overlays across 26 U.S. states and 33 cities from OHQS v1.5.0, with CSV, JSON, and Markdown table exports."
+    />
+    <style>
+      :root {
+        --bg: #f8fafc;
+        --surface: #ffffff;
+        --ink: #0f172a;
+        --muted: #475569;
+        --border: #e2e8f0;
+        --accent: #0f766e;
+        --notice-bg: #fffbeb;
+        --notice-border: #f59e0b;
+        --notice-ink: #78350f;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.55;
+      }
+      header {
+        background: #0f172a;
+        color: #f8fafc;
+        padding: 2rem 1.25rem;
+      }
+      .wrap {
+        max-width: 1180px;
+        margin: 0 auto;
+      }
+      .eyebrow {
+        margin: 0 0 0.35rem;
+        font-size: 0.76rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #5eead4;
+        font-weight: 700;
+      }
+      header h1 {
+        margin: 0 0 0.5rem;
+        font-size: 1.9rem;
+        letter-spacing: -0.02em;
+      }
+      header p {
+        margin: 0;
+        color: #cbd5e1;
+        max-width: 80ch;
+        font-size: 0.96rem;
+      }
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+        margin-top: 1.1rem;
+      }
+      .links a {
+        display: inline-block;
+        padding: 0.42rem 0.85rem;
+        border-radius: 8px;
+        text-decoration: none;
+        font-size: 0.85rem;
+        font-weight: 600;
+        background: #1e293b;
+        color: #f8fafc;
+        border: 1px solid #334155;
+      }
+      .links a.primary {
+        background: #14b8a6;
+        border-color: #14b8a6;
+        color: #042f2e;
+      }
+      main {
+        padding: 1.5rem 1.25rem 3rem;
+      }
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+        gap: 0.8rem;
+        margin-bottom: 1.35rem;
+      }
+      .stat {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 0.85rem 1rem;
+      }
+      .stat strong {
+        display: block;
+        font-size: 1.35rem;
+      }
+      .stat span {
+        font-size: 0.82rem;
+        color: var(--muted);
+      }
+      .controls {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 1rem 1.15rem;
+        margin-bottom: 1.2rem;
+      }
+      .controls-grid {
+        display: grid;
+        grid-template-columns: minmax(210px, 2fr) repeat(3, minmax(150px, 1fr));
+        gap: 0.65rem;
+      }
+      @media (max-width: 860px) {
+        .controls-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+      input[type="search"],
+      select {
+        width: 100%;
+        padding: 0.5rem 0.7rem;
+        border: 1px solid #cbd5e1;
+        border-radius: 8px;
+        font-size: 0.88rem;
+        background: #fff;
+        color: var(--ink);
+      }
+      .toolbar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 0.65rem;
+        margin-top: 0.85rem;
+        padding-top: 0.85rem;
+        border-top: 1px solid var(--border);
+      }
+      .btn-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.45rem;
+      }
+      .btn {
+        border: 1px solid #cbd5e1;
+        background: #fff;
+        color: #0f172a;
+        border-radius: 8px;
+        padding: 0.4rem 0.78rem;
+        font-size: 0.82rem;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      .btn.primary {
+        background: var(--accent);
+        border-color: var(--accent);
+        color: #fff;
+      }
+      .btn.active {
+        background: #0f172a;
+        border-color: #0f172a;
+        color: #fff;
+      }
+      .cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 0.9rem;
+      }
+      details.card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 1rem 1.15rem;
+      }
+      details.card summary {
+        cursor: pointer;
+        list-style: none;
+      }
+      details.card summary::-webkit-details-marker {
+        display: none;
+      }
+      .card-head {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 0.5rem;
+      }
+      .card-head h2 {
+        margin: 0;
+        font-size: 1.05rem;
+      }
+      .badges {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.35rem;
+      }
+      .badge {
+        display: inline-block;
+        padding: 0.14rem 0.5rem;
+        border-radius: 6px;
+        font-size: 0.74rem;
+        font-weight: 600;
+        background: #e2e8f0;
+        color: #1e293b;
+      }
+      .badge.statute {
+        background: #fef3c7;
+        color: #92400e;
+      }
+      .badge.trade {
+        background: #ccfbf1;
+        color: #115e59;
+      }
+      .summary-text {
+        margin: 0.45rem 0 0;
+        color: #334155;
+        font-size: 0.91rem;
+      }
+      .meta-line {
+        margin: 0.35rem 0 0;
+        font-size: 0.8rem;
+        color: var(--muted);
+      }
+      .detail-body {
+        margin-top: 0.95rem;
+        padding-top: 0.9rem;
+        border-top: 1px solid var(--border);
+      }
+      .detail-body h3 {
+        margin: 0.75rem 0 0.3rem;
+        font-size: 0.84rem;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: var(--muted);
+      }
+      .detail-body ul {
+        margin: 0.2rem 0 0.5rem;
+        padding-left: 1.25rem;
+      }
+      .detail-body li {
+        margin: 0.2rem 0;
+        font-size: 0.9rem;
+      }
+      .quote {
+        border-left: 3px solid #94a3b8;
+        padding-left: 0.75rem;
+        color: #334155;
+        margin: 0.4rem 0;
+        font-size: 0.88rem;
+      }
+      .disclaimer {
+        margin-top: 0.9rem;
+        padding: 0.75rem 0.9rem;
+        border-radius: 8px;
+        background: var(--notice-bg);
+        border: 1px solid var(--notice-border);
+        color: var(--notice-ink);
+        font-size: 0.84rem;
+      }
+      .source-links a {
+        color: var(--accent);
+        font-weight: 600;
+        word-break: break-all;
+      }
+      footer {
+        margin-top: 2rem;
+        padding-top: 1rem;
+        border-top: 1px solid var(--border);
+        font-size: 0.84rem;
+        color: var(--muted);
+      }
+      footer a {
+        color: var(--accent);
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <p class="eyebrow">InstaBids Labs, Inc. · CC BY 4.0 Civic Open Data (OHQS v1.5.0)</p>
+        <h1>U.S. Municipal Home Permit Rules Atlas</h1>
+        <p>
+          Explore <strong>47 published flagship municipal <code>.gov</code> residential permit overlays across 26 U.S. states and 33 cities</strong> — grounded in dated official municipal, county, and state records with SHA-256 capture hashes, verbatim quotes, and 1-click CSV, JSON, and Markdown exports.
+        </p>
+        <div class="links">
+          <a class="primary" href="https://instabids.ai/us/scope-checklists/coverage" rel="nofollow noopener noreferrer">Live Coverage Matrix on instabids.ai</a>
+          <a href="https://instabids.ai/us/research/2027-us-home-permit-complexity-and-code-cliff-index" rel="nofollow noopener noreferrer">2027 Permit Complexity &amp; Code-Cliff Index</a>
+          <a href="https://instabids.ai/us/building-permits" rel="nofollow noopener noreferrer">U.S. Building Permits Hub</a>
+          <a href="https://instabids.github.io/" rel="noopener noreferrer">InstaBids Open Source Hub</a>
+          <a href="https://github.com/instabids/us-home-permit-rules-atlas" rel="noopener noreferrer">GitHub Repository</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="stats" aria-label="Atlas summary">
+        <div class="stat"><strong id="stat-overlays">47</strong><span>Published Municipal Overlays</span></div>
+        <div class="stat"><strong id="stat-states">26</strong><span>U.S. States Covered</span></div>
+        <div class="stat"><strong id="stat-cities">33</strong><span>Cities &amp; Counties</span></div>
+        <div class="stat"><strong>100% .gov</strong><span>Official Public-Record Sources · Zero Invented Prices</span></div>
+      </section>
+
+      <section class="controls" aria-label="Filters and exports">
+        <div class="controls-grid">
+          <input id="search" type="search" placeholder="Search city, state, trade, permit rule, or ordinance..." aria-label="Search overlays" />
+          <select id="state-filter" aria-label="Filter by state"><option value="">All 26 States</option></select>
+          <select id="trade-filter" aria-label="Filter by trade"><option value="">All Trades</option></select>
+          <select id="scope-filter" aria-label="Filter by rule scope">
+            <option value="all">All Rule Scopes</option>
+            <option value="statute">State Statute + Local</option>
+            <option value="local">Municipal Department Only</option>
+          </select>
+        </div>
+        <div class="toolbar">
+          <div class="btn-group" style="align-items:center;">
+            <span id="count-label" style="font-size:0.86rem;color:var(--muted);margin-right:0.5rem;">Loading overlays...</span>
+            <button type="button" id="lang-en" class="btn active">English</button>
+            <button type="button" id="lang-es" class="btn">Español</button>
+          </div>
+          <div class="btn-group">
+            <button type="button" id="export-csv" class="btn primary">Download CSV</button>
+            <button type="button" id="export-json" class="btn">Download JSON</button>
+            <button type="button" id="copy-md" class="btn">Copy Markdown Table</button>
+          </div>
+        </div>
+      </section>
+
+      <div id="cards" class="cards"></div>
+
+      <footer>
+        Atlas code: <strong>MIT License</strong>. Municipal permit overlay snapshot: <strong>CC BY 4.0</strong> by <strong>InstaBids Labs, Inc.</strong>
+        (<a href="https://instabids.ai" rel="nofollow noopener noreferrer">instabids.ai</a>).
+        All permit summaries are informational context grounded in dated official public records and are not legal advice; confirm current requirements directly with the listed building department. Zero cookies, zero telemetry, zero invented dollar prices.
+      </footer>
+    </main>
+
+    <script>
+      const state = {
+        overlays: [],
+        query: "",
+        stateCode: "",
+        trade: "",
+        scope: "all",
+        lang: "en",
+      };
+      const el = (id) => document.getElementById(id);
+
+      function isStatuteOverlay(o) {
+        return (o.public_disclaimer || "").startsWith("State statute");
+      }
+
+      function escapeHtml(s) {
+        return String(s ?? "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function getFiltered() {
+        const q = state.query.trim().toLowerCase();
+        return state.overlays.filter((o) => {
+          if (state.stateCode && o.state !== state.stateCode) return false;
+          if (state.trade && o.trade_slug !== state.trade) return false;
+          if (state.scope === "statute" && !isStatuteOverlay(o)) return false;
+          if (state.scope === "local" && isStatuteOverlay(o)) return false;
+          if (!q) return true;
+          const hay = [
+            o.overlay_id,
+            o.city,
+            o.state,
+            o.county,
+            o.trade_slug,
+            o.local_building_department,
+            o.ordinance_or_packet,
+            o.permit_required_summary?.en,
+            o.permit_required_summary?.es,
+            ...(o.technical_rules || []),
+            ...(o.submittal_checklist || []),
+          ]
+            .join(" ")
+            .toLowerCase();
+          return hay.includes(q);
+        });
+      }
+
+      function renderCards() {
+        const items = getFiltered();
+        el("count-label").textContent = `Showing ${items.length} of ${state.overlays.length} overlays`;
+        const host = el("cards");
+        host.innerHTML = "";
+        for (const o of items) {
+          const det = document.createElement("details");
+          det.className = "card";
+          const statuteBadge = isStatuteOverlay(o)
+            ? '<span class="badge statute">State Statute + Local</span>'
+            : '<span class="badge">Municipal .gov</span>';
+          const summaryTxt =
+            state.lang === "es"
+              ? o.permit_required_summary?.es || o.permit_required_summary?.en
+              : o.permit_required_summary?.en || "";
+          const checklistHtml = (o.submittal_checklist || [])
+            .map((x) => `<li>${escapeHtml(x)}</li>`)
+            .join("");
+          const rulesHtml = (o.technical_rules || [])
+            .map((x) => `<li>${escapeHtml(x)}</li>`)
+            .join("");
+          const prohHtml = (o.prohibited_areas || [])
+            .map((x) => `<li>${escapeHtml(x)}</li>`)
+            .join("");
+          const quotesHtml = (o.verbatim_quotes || [])
+            .map(
+              (vq) =>
+                `<div class="quote"><strong>${escapeHtml(vq.source_id)}:</strong> "${escapeHtml(vq.quote)}"</div>`
+            )
+            .join("");
+          const urlsHtml = (o.source_urls || [])
+            .map(
+              (u) =>
+                `<li><a href="${escapeHtml(u)}" target="_blank" rel="noopener noreferrer">${escapeHtml(u)}</a></li>`
+            )
+            .join("");
+
+          det.innerHTML = `
+            <summary>
+              <div class="card-head">
+                <h2>${escapeHtml(o.city)}, ${escapeHtml(o.state)} — ${escapeHtml(o.ordinance_or_packet)}</h2>
+                <div class="badges">
+                  <span class="badge trade">${escapeHtml(o.trade_slug)}</span>
+                  ${statuteBadge}
+                </div>
+              </div>
+              <p class="summary-text">${escapeHtml(summaryTxt)}</p>
+              <p class="meta-line">${escapeHtml(o.local_building_department)} · County: ${escapeHtml(o.county)} · Checked: ${escapeHtml(o.checked_on)} · Click to expand checklist, quotes &amp; .gov sources</p>
+            </summary>
+            <div class="detail-body">
+              ${checklistHtml ? `<h3>Submittal Checklist</h3><ul>${checklistHtml}</ul>` : ""}
+              ${rulesHtml ? `<h3>Technical &amp; Dimensional Rules</h3><ul>${rulesHtml}</ul>` : ""}
+              ${prohHtml ? `<h3>Prohibited Areas / Restrictions</h3><ul>${prohHtml}</ul>` : ""}
+              ${quotesHtml ? `<h3>Verbatim Official Quotes</h3>${quotesHtml}` : ""}
+              <h3>Official Public-Record Sources</h3>
+              <ul class="source-links">${urlsHtml}</ul>
+              <div class="disclaimer"><strong>Public Disclaimer:</strong> ${escapeHtml(o.public_disclaimer)}</div>
+            </div>
+          `;
+          host.appendChild(det);
+        }
+      }
+
+      function csvCell(v) {
+        const s = String(v ?? "");
+        return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+      }
+
+      function downloadBlob(content, mime, filename) {
+        const blob = new Blob([content], { type: mime });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+      }
+
+      el("export-csv").addEventListener("click", () => {
+        const items = getFiltered();
+        const headers = [
+          "overlay_id",
+          "state",
+          "city",
+          "county",
+          "trade_slug",
+          "local_building_department",
+          "ordinance_or_packet",
+          "checked_on",
+          "permit_required_summary_en",
+          "source_urls",
+          "public_disclaimer",
+        ];
+        const rows = [headers.join(",")];
+        for (const o of items) {
+          rows.push(
+            [
+              o.overlay_id,
+              o.state,
+              o.city,
+              o.county,
+              o.trade_slug,
+              o.local_building_department,
+              o.ordinance_or_packet,
+              o.checked_on,
+              o.permit_required_summary?.en || "",
+              (o.source_urls || []).join("; "),
+              o.public_disclaimer,
+            ]
+              .map(csvCell)
+              .join(",")
+          );
+        }
+        downloadBlob(rows.join("\n") + "\n", "text/csv;charset=utf-8", "us-home-permit-rules-atlas.csv");
+      });
+
+      el("export-json").addEventListener("click", () => {
+        const items = getFiltered();
+        const payload = {
+          schema_version: "1.0",
+          license: "CC-BY-4.0",
+          source: "https://instabids.github.io/us-home-permit-rules-atlas/",
+          total_overlays: items.length,
+          overlays: items,
+        };
+        downloadBlob(
+          JSON.stringify(payload, null, 2) + "\n",
+          "application/json;charset=utf-8",
+          "us-home-permit-rules-atlas.json"
+        );
+      });
+
+      el("copy-md").addEventListener("click", async () => {
+        const items = getFiltered();
+        const lines = [
+          "| State | City | Trade | Building Department | Checked | Official Source |",
+          "| --- | --- | --- | --- | --- | --- |",
+        ];
+        for (const o of items) {
+          const url = (o.source_urls || [])[0] || "";
+          lines.push(
+            `| ${o.state} | ${o.city} | \`${o.trade_slug}\` | ${o.local_building_department.replace(/\|/g, "/")} | ${o.checked_on} | [Source](${url}) |`
+          );
+        }
+        lines.push(
+          "",
+          "> Informational context from dated official public records (CC BY 4.0, InstaBids Labs, Inc.) — not legal advice; confirm current requirements with the local building department."
+        );
+        const btn = el("copy-md");
+        try {
+          await navigator.clipboard.writeText(lines.join("\n"));
+          btn.textContent = "Copied Markdown!";
+          setTimeout(() => (btn.textContent = "Copy Markdown Table"), 1600);
+        } catch {
+          btn.textContent = "Copy failed";
+        }
+      });
+
+      el("search").addEventListener("input", (e) => {
+        state.query = e.target.value;
+        renderCards();
+      });
+      el("state-filter").addEventListener("change", (e) => {
+        state.stateCode = e.target.value;
+        renderCards();
+      });
+      el("trade-filter").addEventListener("change", (e) => {
+        state.trade = e.target.value;
+        renderCards();
+      });
+      el("scope-filter").addEventListener("change", (e) => {
+        state.scope = e.target.value;
+        renderCards();
+      });
+      el("lang-en").addEventListener("click", () => {
+        state.lang = "en";
+        el("lang-en").classList.add("active");
+        el("lang-es").classList.remove("active");
+        renderCards();
+      });
+      el("lang-es").addEventListener("click", () => {
+        state.lang = "es";
+        el("lang-es").classList.add("active");
+        el("lang-en").classList.remove("active");
+        renderCards();
+      });
+
+      fetch("./overlays.json")
+        .then((r) => r.json())
+        .then((doc) => {
+          state.overlays = doc.overlays || [];
+          const states = [...new Set(state.overlays.map((o) => o.state))].sort();
+          const cities = new Set(state.overlays.map((o) => `${o.city},${o.state}`));
+          const trades = [...new Set(state.overlays.map((o) => o.trade_slug))].sort();
+          el("stat-overlays").textContent = String(state.overlays.length);
+          el("stat-states").textContent = String(states.length);
+          el("stat-cities").textContent = String(cities.size);
+
+          const sf = el("state-filter");
+          for (const st of states) {
+            const opt = document.createElement("option");
+            opt.value = st;
+            opt.textContent = `${st} (${state.overlays.filter((o) => o.state === st).length})`;
+            sf.appendChild(opt);
+          }
+          const tf = el("trade-filter");
+          for (const tr of trades) {
+            const opt = document.createElement("option");
+            opt.value = tr;
+            opt.textContent = tr;
+            tf.appendChild(opt);
+          }
+          renderCards();
+        });
+    </script>
+  </body>
+</html>
