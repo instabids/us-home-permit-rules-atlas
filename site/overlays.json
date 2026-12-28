@@ -3,7 +3,7 @@
   "license": "CC-BY-4.0",
   "checked_on": "2026-12-28",
   "default_public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with your local building department. InstaBids does not check, verify, or require contractor licenses or insurance.",
-  "total_overlays": 71,
+  "total_overlays": 75,
   "overlays": [
     {
       "overlay_id": "fl-lighthouse-point__artificial-turf",
@@ -3974,6 +3974,254 @@
         "denver_co_quick_permits": "fd49b13003d9b347f91c99785728a6446c54532d1fca8bdcba3852f24340e7d4"
       },
       "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City and County of Denver Community Planning & Development. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "ca-san-francisco__work-exempt-from-permit-interior-roof-and-exterior",
+      "city": "San Francisco",
+      "state": "CA",
+      "county": "San Francisco",
+      "trade_slug": "roofer",
+      "pack_ids": [
+        "roof.repair",
+        "roof.replacement",
+        "fence.installation",
+        "deck.installation",
+        "residential_solar.installation",
+        "flooring.installation",
+        "drywall.repair",
+        "windows_and_doors.replacement",
+        "concrete.installation"
+      ],
+      "local_building_department": "San Francisco Department of Building Inspection (DBI)",
+      "ordinance_or_packet": "San Francisco Department of Building Inspection (DBI): Work Exempt from Permit (SFBC Sec. 106A.2)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "San Francisco DBI exempts minor reroofing <=25% of total roof area in any 12-month period (without framing changes), small rooftop solar on non-landmarks (electrical permit may still apply), detached sheds <100 sq ft and <=8 ft tall, rear/side-yard fences <6 ft at the rear of the property, retaining walls <=4 ft, non-exit platforms/walks <=30 inches above grade, interior non-fire-rated doors, painting/papering, minor plaster/wallboard repairs, and non-bathroom flooring replacements (informational summary—verify current local rules directly with SF DBI).",
+        "es": "El Departamento de Inspección de Edificaciones de San Francisco (DBI) exime retechados <=25% del techo en un periodo de 12 meses sin cambios estructurales, sistemas solares residenciales pequeños fuera de edificios históricos (puede requerir permiso eléctrico), cobertizos <100 pies cuadrados y <=8 pies de alto, cercas traseras <6 pies, muros <=4 pies, pisos fuera de baños y pintura o resanes menores (confirme reglas vigentes directamente con SF DBI)."
+      },
+      "submittal_checklist": [
+        "Confirm whether the building is a designated historical landmark or subject to Planning review before relying on DBI permit exemptions",
+        "Check separate electrical, plumbing, or mechanical permit triggers (e.g., electrical permits for small residential rooftop solar systems)",
+        "Pull a building permit if reroofing exceeds 25% of roof surface area in any 12-month period or involves structural roof framing"
+      ],
+      "technical_rules": [
+        "Roofing & solar exemptions: reroofing <=25% of total roof surface area in any 12-month period without framing work; small residential rooftop solar on non-landmarks (electrical permit may still apply)",
+        "Exterior exemptions: detached sheds <100 sq ft and <=8 ft tall, fences <6 ft at rear/side lot lines at rear of property, retaining walls <=4 ft (no surcharge), non-exit platforms/walks/driveways <=30 inches above grade, and above-grade prefab pools <=5,000 gallons",
+        "Interior exemptions: non-fire-rated inside doors, painting/papering, minor non-fire-rated plaster/wallboard repairs, and flooring installations outside bathrooms not removing required flooring"
+      ],
+      "prohibited_areas": [
+        "Designated historic landmarks do not qualify for the small residential rooftop solar building-permit exemption; bathroom floor covering changes are excluded from the flooring exemption"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "san_francisco_ca_permit_exemptions",
+          "quote": "Reroofing without the installation, repair or removal of roof material, if the total surface area of the roof reroofed in any 12-month period does not exceed 25 percent of the entire surface area of the roof."
+        },
+        {
+          "source_id": "san_francisco_ca_permit_exemptions",
+          "quote": "One-story detached accessory buildings or structures used as tool and storage sheds, playhouses and similar uses, if the projected roof area is less than 100 square feet (9.29 m2) and no taller than 8 feet."
+        },
+        {
+          "source_id": "san_francisco_ca_permit_exemptions",
+          "quote": "Fences less than 6 feet (1829 mm) high located at the rear and side lot lines at the rear of the property."
+        },
+        {
+          "source_id": "san_francisco_ca_permit_exemptions",
+          "quote": "Installations or replacement of floor coverings in areas other than bathrooms not requiring the removal of existing required flooring."
+        }
+      ],
+      "source_urls": [
+        "https://www.sf.gov/information--check-if-your-construction-project-needs-permit"
+      ],
+      "capture_sha256s": {
+        "san_francisco_ca_permit_exemptions": "1ea0505d5a087de1c6cf4f47bc72ae44b6f966b1ac59873b6d4f32255ad8c758"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with San Francisco Department of Building Inspection (DBI). InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "mn-minneapolis__work-exempt-from-permit-exterior-and-interior",
+      "city": "Minneapolis",
+      "state": "MN",
+      "county": "Hennepin",
+      "trade_slug": "deck-builder",
+      "pack_ids": [
+        "deck.installation",
+        "fence.installation",
+        "gutter.replacement",
+        "siding.repair",
+        "swimming_pool.installation",
+        "countertop.installation",
+        "cabinet_refacing.renovation",
+        "flooring.installation",
+        "carpet.installation"
+      ],
+      "local_building_department": "City of Minneapolis Construction Code Services (CCS)",
+      "ordinance_or_packet": "City of Minneapolis Construction Permits: Work Exempt from Permit (MN Rules 1300.0120 & Ch. 4714)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "City of Minneapolis exempts freestanding decks/platforms/stoops <30 inches high not attached to a frost-footing structure and not serving the main dwelling entrance, fences <=7 ft high, gutter systems, soffits/fascia/trim, one-story sheds <200 sq ft, window awnings <=54 inches, private non-accessible walkways, interior cabinets and countertops, floor tile and carpeting, wallpaper/paint, and CO/smoke alarms—while requiring emergency-repair permits to be filed within the next working business day (informational summary—verify current local rules directly with City of Minneapolis).",
+        "es": "La Ciudad de Minneapolis exime tarimas o plataformas independientes <30 pulgadas de alto sin cimentación contra heladas y que no sirvan la entrada principal, cercas <=7 pies, canaletas, sofito/molduras, cobertizos <200 pies cuadrados, toldos <=54 pulgadas, gabinetes y cubiertas interiores, loseta/alfombra, pintura y detectores de humo/CO; en reparaciones de emergencia el permiso debe solicitarse el siguiente día hábil (confirme reglas vigentes directamente con la Ciudad de Minneapolis)."
+      },
+      "submittal_checklist": [
+        "Verify exact size, height, and zoning placement conditions under MN Administrative Rules 1300.0120 before starting permit-exempt yard structures",
+        "Submit permit applications within the next working business day whenever emergency repairs are performed prior to applying",
+        "Pull separate trade permits for connected plumbing, mechanical, or electrical work beyond portable/self-contained appliances"
+      ],
+      "technical_rules": [
+        "Exterior exemptions: freestanding decks/platforms/stoops <30 inches high (not attached to frost footings and not serving the main dwelling entrance), fences <=7 ft high, gutter systems, soffits/fascia/trim, one-story sheds <200 sq ft, window awnings <=54 inches, and private walkways not on an accessible route",
+        "Interior exemptions: installation, replacement, and repair of cabinets and countertops, floor tile and carpeting, wallpaper and paint, and carbon monoxide/smoke alarms",
+        "Emergency repairs may proceed before applying, provided the permit application is submitted within the next working business day"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "minneapolis_mn_work_exempt_from_permit",
+          "quote": "Emergency repairs can be done before you apply for a permit. You must apply within the next working business day."
+        },
+        {
+          "source_id": "minneapolis_mn_work_exempt_from_permit",
+          "quote": "Decks, platforms and stoops that: Are freestanding and less than 30 inches high Are not attached to a structure with frost footings Do not serve the main entrance to the dwelling unit"
+        },
+        {
+          "source_id": "minneapolis_mn_work_exempt_from_permit",
+          "quote": "Fences no more than seven feet high"
+        },
+        {
+          "source_id": "minneapolis_mn_work_exempt_from_permit",
+          "quote": "Cabinets and countertops"
+        }
+      ],
+      "source_urls": [
+        "https://www.minneapolismn.gov/business-services/licenses-permits-inspections/construction-permits/exempt-from-permit/"
+      ],
+      "capture_sha256s": {
+        "minneapolis_mn_work_exempt_from_permit": "de4e0688e0673ab34f4138807dab44693e0d0b304f2677487030fcb6ed405ccc"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Minneapolis Construction Code Services (CCS). InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "ca-sacramento__minor-permits-no-plans-required",
+      "city": "Sacramento",
+      "state": "CA",
+      "county": "Sacramento",
+      "trade_slug": "hvac",
+      "pack_ids": [
+        "water_heater.replacement",
+        "hvac.replacement",
+        "roof.replacement",
+        "electrical_panel.replacement",
+        "kitchen.renovation",
+        "bathroom.renovation"
+      ],
+      "local_building_department": "City of Sacramento Community Development Department (Building Division)",
+      "ordinance_or_packet": "City of Sacramento Community Development: Minor Permits (No Construction Plans Required — EZ Permit & Web Portal)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "City of Sacramento issues no-plan-review Minor Permits (code compliance confirmed in the field) by email or through its Public Permit Portal for residential water heaters, HVAC change-outs, re-roofs, main/sub electrical service panels, rewires, fans, new electrical circuits, and non-structural like-for-like kitchen and bathroom remodels (no adding, moving, removing, or altering walls, windows, or doors) (informational summary—verify current local rules directly with Sacramento Building Permit Services).",
+        "es": "La Ciudad de Sacramento emite Permisos Menores sin revisión de planos (verificación de código en campo) por correo o en su Portal Público para calentadores de agua, cambios de HVAC, retechados, tableros eléctricos principales y secundarios, recableado, nuevos circuitos y remodelaciones no estructurales de cocina o baño que no alteren muros, ventanas ni puertas (confirme reglas vigentes directamente con Sacramento Building Permit Services)."
+      },
+      "submittal_checklist": [
+        "Apply online via Sacramento Public Permit Portal for qualifying residential water heater, HVAC, re-roof, or minor electrical panel/circuit permits",
+        "For like-for-like non-structural kitchen or bathroom remodels via EZ Permit email, submit Universal Building Permit Application (CDD-0200), Planning Exemption Form Express (CDD-0035), and Residential Interior Remodel Questionnaire (CDD-0162)",
+        "Schedule field inspections directly because Minor Permits perform all code-compliance review in the field rather than through plan check"
+      ],
+      "technical_rules": [
+        "Minor permits require NO construction plans; all review for code compliance is performed in the field",
+        "Qualifying residential Minor Permit scopes: water heaters, HVAC systems (1-2 family), re-roofs, main and sub electrical service panels, rewire work, whole-house/ceiling fans, and new electrical circuits",
+        "Non-structural kitchen and bathroom remodels (not adding, moving, removing, or altering any wall, window, or door) also qualify via EZ Permit email submittal"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "sacramento_ca_minor_permits",
+          "quote": "A minor permit is a permit for which no construction plans are required. All review for code compliance is performed in the field."
+        },
+        {
+          "source_id": "sacramento_ca_minor_permits",
+          "quote": "Building permits for residential kitchen and bathroom remodels not involving structural (adding, moving, removing, altering a wall, window or door) alteration"
+        },
+        {
+          "source_id": "sacramento_ca_minor_permits",
+          "quote": "Residential and commercial water heaters"
+        },
+        {
+          "source_id": "sacramento_ca_minor_permits",
+          "quote": "Main and sub service panels"
+        }
+      ],
+      "source_urls": [
+        "https://www.cityofsacramento.gov/community-development/building/permit-services/minor-permits"
+      ],
+      "capture_sha256s": {
+        "sacramento_ca_minor_permits": "d54bc0d8607aa9cf6db7e1eed92d43d230d77ea27aad825361ae45acc167b81e"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Sacramento Community Development Department (Building Division). InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "fl-orlando__residential-permitting-plans-and-product-approvals",
+      "city": "Orlando",
+      "state": "FL",
+      "county": "Orange",
+      "trade_slug": "roofer",
+      "pack_ids": [
+        "roof.replacement",
+        "roofing_insulation.installation",
+        "insulation.installation",
+        "kitchen.renovation",
+        "bathroom.renovation",
+        "electrical_panel.replacement",
+        "plumbing.replacement",
+        "hvac.replacement"
+      ],
+      "local_building_department": "City of Orlando Permitting Services Division",
+      "ordinance_or_packet": "City of Orlando Permitting Services: Residential Permitting Requirements & Florida Product Approvals",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "City of Orlando requires building permits plus separate electrical, plumbing, and gas trade permits for most residential construction—requiring scaled, dimensioned construction plans signed/sealed by a Florida-registered architect or engineer when applicable, energy/wind-load/roof-ventilation calculations, ICC reports for spray-foam insulation, and Florida DBPR Product Approval (FL #) Application Detail sheets plus manufacturer installation instructions for regulated exterior/envelope products (informational summary—verify current local rules directly with City of Orlando Permitting Services).",
+        "es": "La Ciudad de Orlando exige permisos de construcción más permisos separados eléctricos, de plomería y gas para la mayoría de las obras residenciales, solicitando planos acotados a escala, cálculos de energía/carga de viento/ventilación de techo, reporte ICC para aislamiento de espuma en aerosol y documentación de Aprobación de Producto de Florida (FL #) junto con instrucciones del fabricante (confirme reglas vigentes directamente con City of Orlando Permitting Services)."
+      },
+      "submittal_checklist": [
+        "Upload scaled, dimensioned construction plans (architectural, structural/foundation, floor plan, electrical plan, truss package, wind-load, energy, and roof-ventilation calculations as applicable)",
+        "Include an ICC evaluation report whenever installing spray-foam insulation",
+        "Attach Florida DBPR Product Approval (FL #) Application Detail cover sheet and manufacturer installation instructions for regulated roofing, window, door, or envelope products"
+      ],
+      "technical_rules": [
+        "Building permit plus separate electrical, plumbing, and gas trade permits are required for most residential construction projects",
+        "Plan packages must be dimensioned and drawn to scale, including structural/foundation/wall-section details, wind-load and roof-ventilation calculations, energy calculations, and ICC report for foam insulation when applicable",
+        "Regulated products require Florida Product Approval (FL #) Application Detail from Florida DBPR plus manufacturer installation instructions"
+      ],
+      "prohibited_areas": [
+        "Specialized planned neighborhoods (such as Baldwin Park) require written Property Owner/Developer or Town Architect authorization prior to permitting"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "orlando_fl_residential_permitting_requirements",
+          "quote": "Trade permits are also required for electrical, plumbing, gas or other applicable work."
+        },
+        {
+          "source_id": "orlando_fl_residential_permitting_requirements",
+          "quote": "ICC report for foam insulation , if applicable"
+        },
+        {
+          "source_id": "orlando_fl_residential_permitting_requirements",
+          "quote": "If your project includes products that require Florida Product Approval, provide the manufacturer's installation instructions and the Application Detail page from the Florida Department of Business and Professional Regulation (DBPR)."
+        },
+        {
+          "source_id": "orlando_fl_residential_permitting_requirements",
+          "quote": "Wind load calculations Roof ventilation calculations"
+        }
+      ],
+      "source_urls": [
+        "https://www.orlando.gov/Building-Development/Permits-Inspections/Get-a-Permit/Permitting-Checklists/Residential-Permitting-Requirements"
+      ],
+      "capture_sha256s": {
+        "orlando_fl_residential_permitting_requirements": "d0d26bed4a2afcd56703d00a747b3258c5ee0c49cff4ab7800f87a5e7f9fbfee"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Orlando Permitting Services Division. InstaBids does not check, verify, or require contractor licenses or insurance.",
       "license": "CC-BY-4.0"
     }
   ]
