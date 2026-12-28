@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "license": "CC-BY-4.0",
   "checked_on": "2026-12-28",
-  "total_overlays": 76,
+  "total_overlays": 77,
   "default_public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with your local building department. InstaBids does not check, verify, or require contractor licenses or insurance.",
   "overlays": [
     {
@@ -3786,6 +3786,77 @@
         "houston_tx_condensing_unit_permit": "daf5a9f4bc4bc59229e9507823a730d523bde1fe87e8706593c41f0bf32155bf"
       },
       "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Houston Permitting Center. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "az-phoenix__work-exempt-from-permit-building-and-electrical",
+      "city": "Phoenix",
+      "state": "AZ",
+      "county": "Maricopa",
+      "trade_slug": "roofer",
+      "pack_ids": [
+        "roof.replacement",
+        "roof.repair",
+        "fence.installation",
+        "deck.installation",
+        "siding.replacement",
+        "drywall.repair",
+        "drywall.installation",
+        "swimming_pool.installation",
+        "electrical_panel.repair",
+        "electrical_panel.replacement",
+        "appliance.repair",
+        "concrete.installation"
+      ],
+      "local_building_department": "City of Phoenix Planning & Development Department",
+      "ordinance_or_packet": "City of Phoenix 2024 Building Construction Code (PBCC) Ch. 1 [A], Sec. 105.2 — Work Exempt from Permit (Ord. G-7397, eff. Aug. 1, 2025)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "City of Phoenix 2024 PBCC Ch. 1 [A], Sec. 105.2 (Ord. G-7397, eff. Aug. 1, 2025) exempts one-story detached accessory structures <=200 sq ft (excluding storm shelters; unaltered shipping containers <=320 sq ft; subject to Zoning Ordinance), non-pool-barrier fences <=3 ft and same-material/height/location single-family fence replacements (fences 3–7 ft require a City code/Zoning permit only), retaining walls <=40 inches from top of footing, platforms/sidewalks/driveways <=30 inches above adjacent grade, same-material roof replacement or recover, nonstructural exterior covering over existing weatherproof covering (EIFS requires a permit), minor wall/ceiling patching, above-ground prefabricated pools <18 inches deep and <=5,000 gallons, and like-for-like <=60A switches/outlets or <=125A breakers other than service disconnects (informational summary—verify current local rules directly with Phoenix Planning & Development).",
+        "es": "El Código de Construcción de Phoenix 2024 (PBCC Cap. 1 [A], Sec. 105.2, Ord. G-7397, vigente desde el 1 de agosto de 2025) exime estructuras accesorias independientes de un piso <=200 pies cuadrados (sin incluir refugios contra tormentas; contenedores sin modificar <=320 pies cuadrados; sujeto a la Ordenanza de Zonificación), cercas que no sean barreras de piscina <=3 pies y reemplazos iguales de cercas residenciales permitidas en el mismo lugar y altura (cercas de 3 a 7 pies requieren permiso de código municipal y zonificación únicamente), muros de contención <=40 pulgadas desde la parte superior de la zapata, plataformas/aceras/entradas <=30 pulgadas sobre el nivel adyacente, reemplazo o recubrimiento de techo con el mismo material, revestimiento exterior no estructural sobre cubierta impermeable existente (EIFS sí requiere permiso), parches menores en paredes o techos, piscinas prefabricadas sobre el suelo de <18 pulgadas de profundidad y <=5,000 galones, y reemplazos iguales de interruptores/contactos <=60A o pastillas <=125A que no sean desconectadores de servicio (resumen informativo; confirme las reglas vigentes directamente con Phoenix Planning & Development)."
+      },
+      "submittal_checklist": [
+        "Confirm fence height tier under 2024 PBCC Sec. 105.2 (Ord. G-7397): <=3 ft non-pool-barrier fences and same-material/height/location single-family replacements are exempt; fences between 3 ft and 7 ft require a City code & Zoning Ordinance permit only; fences >7 ft and swimming pool barriers require full permit review",
+        "Confirm retaining-wall height (<=40 inches from top of footing without surcharge or Class I/II/IIIA liquid impoundment) and prefabricated above-ground pool limits (<18 inches deep and <=5,000 gallons)",
+        "Pull separate building or electrical permits for EIFS synthetic stucco, non-exempt structural or egress locking-hardware work, electrical service disconnects, or premises wiring modifications"
+      ],
+      "technical_rules": [
+        "Exempt building work (2024 PBCC Sec. 105.2, Ord. G-7397, eff. Aug. 1, 2025): detached accessory structures <=200 sq ft (other than storm shelters; unaltered Intermodal Shipping Containers <=320 sq ft) complying with Phoenix Zoning Ordinance, non-pool-barrier fences <=3 ft, same-material/height/location single-family fence replacements, retaining walls <=40 inches from top of footing, platforms/sidewalks/driveways <=30 inches above adjacent grade, same-material roof replacement or recover, minor non-structural wall/ceiling patching, and above-ground prefabricated pools <18 inches deep and <=5,000 gallons",
+        "Permit triggers: fences 3–7 ft (City code & Zoning Ordinance permit only) and >7 ft or swimming pool barriers; retaining walls >40 inches or with surcharge; above-ground pools >=18 inches deep or >5,000 gallons; EIFS synthetic stucco; and egress door locking/security hardware changes",
+        "Exempt electrical work: cord-and-plug appliances, like-for-like <=60A switches/receptacles, and like-for-like <=125A circuit breakers or fuses (service disconnects and premises wiring modifications require a permit)"
+      ],
+      "prohibited_areas": [
+        "Exemptions from permit requirements under 2024 PBCC Sec. 105.2 (Ord. G-7397) do not authorize work in violation of the Phoenix Building Construction Code, Phoenix Zoning Ordinance, or other City of Phoenix ordinances"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "phoenix_az_2024_ibc_ch1_pdf",
+          "quote": "Replacement of an existing permitted fence of the same material, height, and location, and accessory to a single-family residence. Fences between 3 feet and 7 feet high require a permit for City code and Zoning Ordinance requirements only."
+        },
+        {
+          "source_id": "phoenix_az_2024_ibc_ch1_pdf",
+          "quote": "Interior and exterior platforms, sidewalks and driveways not more than 30 inches (762 mm) above adjacent grade, and not over any basement or story below and are not part of an accessible route."
+        },
+        {
+          "source_id": "phoenix_az_2024_ibc_ch1_pdf",
+          "quote": "Roof covering replacement or roof recover with the same type of material as the original roofing."
+        },
+        {
+          "source_id": "phoenix_az_2024_ibc_ch1_pdf",
+          "quote": "Exception: Installation of an Exterior Insulation and Finish System (EIFS) requires a permit."
+        },
+        {
+          "source_id": "phoenix_az_2024_ibc_ch1_pdf",
+          "quote": "Replacement in kind of any circuit breaker other than a service disconnect, rated at 125 amperes or less, or any fuse."
+        }
+      ],
+      "source_urls": [
+        "https://www.phoenix.gov/content/dam/phoenix/pddsite/documents/codes-ordinances/amendmentcodes/2024-ibc-ch1.pdf"
+      ],
+      "capture_sha256s": {
+        "phoenix_az_2024_ibc_ch1_pdf": "1cbe5ce7c163a8e93d3700c539740f9739ddbdacaf92ae70f1918d1304b436a5"
+      },
+      "public_disclaimer": "Informational summary of dated public-record municipal permit guidance only; not legal advice. Local rules and exemptions can change — confirm current permit requirements directly with your local building department. InstaBids does not check, verify, or require contractor licenses or insurance.",
       "license": "CC-BY-4.0"
     },
     {
