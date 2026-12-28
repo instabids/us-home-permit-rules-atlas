@@ -8,12 +8,7 @@ from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 HELD_STATES = {"UT", "NJ", "CT", "RI", "ID"}
-EXCLUDED_OVERLAYS = {
-    "in-greenwood__residential-roof-hvac-fence-deck-window-siding",
-    "ky-paducah__residential-building-and-trade-permits",
-    "vt-burlington__short-form-exterior-and-trade-permits",
-    "dc-washington__permitting-process-plats-solar-and-interior",
-}
+EXCLUDED_OVERLAYS: set[str] = set()
 
 
 def main() -> int:
@@ -27,11 +22,11 @@ def main() -> int:
 
     doc = json.loads(ov_raw)
     overlays = doc["overlays"]
-    assert doc["total_overlays"] == 53 and len(overlays) == 53
+    assert doc["total_overlays"] == 57 and len(overlays) == 57
     states = {o["state"] for o in overlays}
     cities = {(o["city"], o["state"]) for o in overlays}
-    assert len(states) == 32 and not (states & HELD_STATES), f"Unexpected states: {states}"
-    assert len(cities) == 39, f"Expected 39 cities, got {len(cities)}"
+    assert len(states) == 36 and "DC" in states and not (states & HELD_STATES), f"Unexpected jurisdictions: {states}"
+    assert len(cities) == 43, f"Expected 43 cities, got {len(cities)}"
     assert not ({o["overlay_id"] for o in overlays} & EXCLUDED_OVERLAYS), "Excluded overlay present"
 
     for o in overlays:

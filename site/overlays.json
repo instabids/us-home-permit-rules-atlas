@@ -3,7 +3,7 @@
   "license": "CC-BY-4.0",
   "checked_on": "2026-12-28",
   "default_public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with your local building department. InstaBids does not check, verify, or require contractor licenses or insurance.",
-  "total_overlays": 53,
+  "total_overlays": 57,
   "overlays": [
     {
       "overlay_id": "fl-lighthouse-point__artificial-turf",
@@ -2859,6 +2859,237 @@
         "detroit_mi_water_sewer_permit": "40774d0018d59ae4081351beeb36dedc2c0cc2bc66cc566d8fa76286a6eb98a3"
       },
       "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Detroit Water and Sewerage Department (DWSD). InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "in-greenwood__residential-roof-hvac-fence-deck-window-siding",
+      "city": "Greenwood",
+      "state": "IN",
+      "county": "Johnson",
+      "trade_slug": "roofer",
+      "pack_ids": [
+        "roof.replacement",
+        "roof.repair",
+        "hvac.replacement",
+        "deck.installation",
+        "fence.installation",
+        "siding.replacement",
+        "windows_and_doors.replacement",
+        "concrete.installation"
+      ],
+      "local_building_department": "City of Greenwood Office of the Building Commissioner",
+      "ordinance_or_packet": "City of Greenwood Building Commissioner: Do I Need a Building Permit? (Indiana Authorized Codes)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Greenwood requires building permits for decks/pergolas/gazebos larger than 3 ft × 3 ft (attached or detached), roof projects removing >=25% of decking, window size changes, structural siding alterations, HVAC replacements altering ductwork or electrical breakers/cables, and all sheds/barns; exempt work includes re-shingling (<25% decking patch), like-for-like HVAC swaps, same-size window replacements, non-structural siding, concrete pads/patios (outside easements/ROW), and fences (subject to 4-ft front / 6-ft max height & easement rules).",
+        "es": "Greenwood exige permiso de construcción para tarimas/pérgolas/glorietas mayores a 3×3 pies (adosadas o independientes), proyectos de techo que retiren >=25% del entablado, cambios de tamaño de ventana, alteraciones estructurales en revestimiento, reemplazos de HVAC que modifiquen ductos o cableado/interruptores eléctricos y cobertizos; están exentos retejados (<25% entablado), cambios equivalentes de HVAC, ventanas del mismo tamaño, revestimiento no estructural, losas/patios de concreto (fuera de servidumbres) y cercas (sujetas a límites de altura de 4 pies al frente / 6 pies máximo)."
+      },
+      "submittal_checklist": [
+        "Apply online using Greenwood's Residential Permit Application and applicable trade packet (decks/pergolas, accessory structures, or remodel)",
+        "Check property easements and public right-of-way before placing concrete patios or fences (Board of Public Works / Engineering Division approvals apply)",
+        "Verify whether an HOA Affirmation of Notification form applies before submitting residential permit packets"
+      ],
+      "technical_rules": [
+        "Roofing & Windows & Siding: permit required if removing >=25% of roof decking, changing window opening size, or altering building structure during siding; shingle overlay/patching <25% decking, same-size window swaps, and non-structural siding are exempt",
+        "HVAC: like-for-like HVAC equipment swaps are exempt; permit required if adding/altering ductwork or replacing electrical cables, increasing breaker size, or adding a disconnect",
+        "Decks, Concrete & Fences: permit required for decks/pergolas/gazebos >3'×3' and all sheds; concrete pads/patios and fences are permit-exempt (fences subject to 4-ft front / 6-ft max height and no easement encroachment without Board approval)"
+      ],
+      "prohibited_areas": [
+        "Concrete pads, patios, and fences may not be placed inside easements without Board of Public Works & Safety approval"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "greenwood_in_building_permits",
+          "quote": "If your roof project involves the removal of 25% or more of the decking, a permit is required."
+        },
+        {
+          "source_id": "greenwood_in_building_permits",
+          "quote": "The City of Greenwood does not require a permit for the “like for like” replacement of HVAC equipment. Should new equipment be installed that requires the replacement of electrical cables, increase in breaker size, or addition of a disconnect, an electrical permit shall be required. Should ductwork be added or altered, a permit shall be required."
+        },
+        {
+          "source_id": "greenwood_in_building_permits",
+          "quote": "If you are replacing windows with the same size, a permit is not required. However, any changes in window size will require a permit so that our inspectors can be sure all structural work meets building code."
+        },
+        {
+          "source_id": "greenwood_in_building_permits",
+          "quote": "A building permit is not required to pour a concrete pad or patio."
+        },
+        {
+          "source_id": "greenwood_in_building_permits",
+          "quote": "Any structure bigger than 3' x 3' requires a permit, regardless of whether it is attached to the house."
+        }
+      ],
+      "source_urls": [
+        "https://www.greenwood.in.gov/division/blocks.php?structureid=199"
+      ],
+      "capture_sha256s": {
+        "greenwood_in_building_permits": "35ad87bda43109549236a66d3370651dbebe99258d8f8920803883f82583f513"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Greenwood Office of the Building Commissioner. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "ky-paducah__residential-building-and-trade-permits",
+      "city": "Paducah",
+      "state": "KY",
+      "county": "McCracken",
+      "trade_slug": "kitchen-remodeler",
+      "pack_ids": [
+        "kitchen.renovation",
+        "bathroom.renovation",
+        "electrical_panel.replacement",
+        "hvac.replacement",
+        "plumbing.replacement"
+      ],
+      "local_building_department": "City of Paducah Community Development (Permits for Construction)",
+      "ordinance_or_packet": "City of Paducah Community Development: Permits for Construction (2018 Kentucky Building & Residential Codes)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Paducah requires building, electrical, mechanical, gas, plumbing, and demolition permits prior to starting regulated construction or remodeling via its 24-hour Online Services Portal, enforcing the adopted 2018 Kentucky Building Code, 2018 Kentucky Residential Code, 2015 International Mechanical Code, and 2017 National Electrical Code with plan review and field inspections.",
+        "es": "Paducah exige permisos de construcción, electricidad, mecánica, gas, plomería y demolición antes de iniciar obras reguladas a través de su Portal de Servicios en Línea 24 horas, aplicando el Código de Construcción y Residencial de Kentucky 2018, el Código Mecánico Internacional 2015 y el Código Eléctrico Nacional 2017 con revisión de planos e inspecciones en campo."
+      },
+      "submittal_checklist": [
+        "Create an account on Paducah's 24-hour Online Services Portal to apply for residential building and construction permits and track reviews",
+        "Submit construction documents for plan review and schedule required follow-up field inspections",
+        "Confirm state vs local inspection jurisdiction (e.g., Kentucky State Plumbing inspection coordination) before rough-in"
+      ],
+      "technical_rules": [
+        "Adopted residential codes: 2018 Kentucky Residential Code (based on 2015 IRC with Kentucky amendments), 2015 International Mechanical Code, 2017 NFPA 70 National Electrical Code, and 2009 IECC for residential",
+        "Permits are required before construction or remodeling work begins to verify authorized construction documents and follow-up field inspections"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "paducah_ky_permits_construction",
+          "quote": "To apply for a permit, the City of Paducah has an Online Services Portal, a 24-hour permitting and service request system."
+        },
+        {
+          "source_id": "paducah_ky_permits_construction",
+          "quote": "The Department of Housing, Buildings and Construction adopted the 2018 Kentucky Building Code (KBC) and the 2018 Kentucky Residential Code (KRC)."
+        }
+      ],
+      "source_urls": [
+        "https://paducahky.gov/departments/community-development/permits-construction"
+      ],
+      "capture_sha256s": {
+        "paducah_ky_permits_construction": "3792186a9703e636a234e22dadeecfd1a2bfda1bf1a9150f5d32ede12f5a4c06"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Paducah Community Development (Permits for Construction). InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "vt-burlington__short-form-exterior-and-trade-permits",
+      "city": "Burlington",
+      "state": "VT",
+      "county": "Chittenden",
+      "trade_slug": "deck-builder",
+      "pack_ids": [
+        "deck.installation",
+        "windows_and_doors.replacement",
+        "roof.replacement",
+        "siding.replacement",
+        "fence.installation",
+        "electrical_panel.replacement",
+        "plumbing.replacement"
+      ],
+      "local_building_department": "City of Burlington Department of Permitting & Inspections (DPI)",
+      "ordinance_or_packet": "City of Burlington Department of Permitting & Inspections (DPI): OpenGov Permit Portal & 2025 Vermont Safety Codes",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Burlington's one-stop Department of Permitting & Inspections processes building, zoning, electrical, and plumbing permits online via OpenGov, offering streamlined Short-Form permit applications for simple residential projects including decks, windows, roofing, siding, fences, and signs under the adopted 2025 Vermont Fire & Building Safety Code, Electrical Safety Rules, and Plumbing Rules.",
+        "es": "El Departamento de Permisos e Inspecciones de Burlington tramita permisos de construcción, zonificación, electricidad y plomería en línea mediante OpenGov, ofreciendo solicitudes simplificadas Short-Form para proyectos sencillos como tarimas, ventanas, techos, revestimiento, cercas y anuncios conforme a los códigos 2025 de Vermont."
+      },
+      "submittal_checklist": [
+        "Create an OpenGov account through Burlington's Department of Permitting & Inspections Project portals",
+        "Use Short-Form permit applications for simple decks, windows, roofing, siding, fences, and signs; use the comprehensive construction and zoning form for larger projects",
+        "Verify whether zoning or Design Advisory Board / Conservation Board review applies before exterior changes"
+      ],
+      "technical_rules": [
+        "Short-form permit applications cover simple projects including decks, windows, roofing, siding, fences, and signs",
+        "Adopted 2025 Vermont trade codes: 2025 Vermont Fire & Building Safety Code, 2025 Vermont Electrical Safety Rules, and 2025 Vermont Plumbing Rules"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "burlington_vt_permits",
+          "quote": "Short-form permit applications for simple projects including decks, windows, roofing, siding, fences, and signs are available."
+        },
+        {
+          "source_id": "burlington_vt_permits",
+          "quote": "For other projects, a more comprehensive construction and zoning permit application form is available."
+        },
+        {
+          "source_id": "burlington_vt_permits",
+          "quote": "2025 Vermont Fire & Building Safety Code"
+        },
+        {
+          "source_id": "burlington_vt_permits",
+          "quote": "2025 Vermont Electrical Safety Rules"
+        }
+      ],
+      "source_urls": [
+        "https://www.burlingtonvt.gov/DPI"
+      ],
+      "capture_sha256s": {
+        "burlington_vt_permits": "7299ea253a658d1db256beda61007ffcb8078455b91de19886b21b5f88ba64c2"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Burlington Department of Permitting & Inspections (DPI). InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "dc-washington__permitting-process-plats-solar-and-interior",
+      "city": "Washington",
+      "state": "DC",
+      "county": "District of Columbia",
+      "trade_slug": "solar-installer",
+      "pack_ids": [
+        "residential_solar.installation",
+        "bathroom.renovation",
+        "kitchen.renovation",
+        "deck.installation",
+        "fence.installation"
+      ],
+      "local_building_department": "District of Columbia Department of Buildings (DOB)",
+      "ordinance_or_packet": "District of Columbia Department of Buildings (DOB): Overview of Permitting Process & DC Surveyor Plat Rules",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Washington, DC Department of Buildings (DOB) requires DC Surveyor-certified building plats showing lot lines and all existing structures for all exterior permit work—explicitly excluding roof-mounted solar systems on one- and two-family dwellings and interior-only jobs such as bathroom remodeling—while checking zoning, Historic Preservation, and Commission of Fine Arts overlays before submittal.",
+        "es": "El Departamento de Edificaciones de Washington, DC (DOB) exige planos topográficos certificados por el DC Surveyor para toda obra exterior con permiso —excluyendo expresamente sistemas solares en techo de viviendas de una o dos familias y obras estrictamente interiores como remodelación de baños— además de revisar restricciones de zonificación, Preservación Histórica y la Comisión de Bellas Artes."
+      },
+      "submittal_checklist": [
+        "Check DC Office of Zoning overlays and preliminary reviewing agencies (Historic Preservation, National Capital Planning Commission, U.S. Commission of Fine Arts)",
+        "Obtain a DC Surveyor-certified building plat showing all existing structures drawn to scale for exterior permit applications (not required for 1–2 family roof-mounted solar or interior-only remodels)",
+        "Follow DOB's ProjectDox residential permitting checklists for plan review and inspection scheduling"
+      ],
+      "technical_rules": [
+        "DC Surveyor-certified building plat REQUIRED for all exterior work, showing lot lines, record dimensions, and all existing structures drawn to scale",
+        "Building plat NOT required for roof-mounted solar systems on one- and two-family dwellings or jobs consisting solely of interior work (e.g., bathroom remodeling)",
+        "Additional reviews may apply from Historic Preservation, National Capital Planning Commission, or U.S. Commission of Fine Arts"
+      ],
+      "prohibited_areas": [
+        "Historic Preservation, NCPC, and Commission of Fine Arts overlay properties require agency review prior to permit approval"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "dc_dob_work_not_requiring_permit",
+          "quote": "Plats are required for all exterior work excluding roof-mounted solar systems for one and two-family dwellings and must show all existing structures drawn to scale. The plat must be certified by the DC Surveyor."
+        },
+        {
+          "source_id": "dc_dob_work_not_requiring_permit",
+          "quote": "Please note that plats are not required for jobs that only consist of interior work (e.g., bathroom remodeling)."
+        },
+        {
+          "source_id": "dc_dob_work_not_requiring_permit",
+          "quote": "Additional development restrictions are administered by other agencies, such as Historic Preservation, the National Capital Planning Commission, the U.S. Commission of Fine Arts, or other preliminary reviewing organizations."
+        }
+      ],
+      "source_urls": [
+        "https://dob.dc.gov/node/1616536"
+      ],
+      "capture_sha256s": {
+        "dc_dob_work_not_requiring_permit": "8fca4fbee24fc7070c136e9bbc8a364b31576902880b575aeb1ec90b6a293888"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with District of Columbia Department of Buildings (DOB). InstaBids does not check, verify, or require contractor licenses or insurance.",
       "license": "CC-BY-4.0"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "projectTitle": "U.S. Municipal Home Permit Rules Atlas",
-  "description": "Zero-dependency civic explorer and CSV/JSON/Markdown exporter for 53 published flagship municipal .gov residential permit overlays across 32 U.S. states and 39 cities from OHQS v1.6.0.",
+  "description": "Zero-dependency civic explorer and CSV/JSON/Markdown exporter for 57 published flagship municipal .gov residential permit overlays across 35 U.S. states + DC and 43 cities from OHQS v1.7.0.",
   "folders": ["site", "tests"],
   "rules": [
     "Preserve every overlay's verbatim public_disclaimer and official .gov URLs whenever quoting or exporting permit overlays.",
