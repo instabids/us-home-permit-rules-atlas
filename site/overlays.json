@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "license": "CC-BY-4.0",
   "checked_on": "2026-12-28",
+  "total_overlays": 76,
   "default_public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with your local building department. InstaBids does not check, verify, or require contractor licenses or insurance.",
-  "total_overlays": 75,
   "overlays": [
     {
       "overlay_id": "fl-lighthouse-point__artificial-turf",
@@ -4038,6 +4038,77 @@
         "san_francisco_ca_permit_exemptions": "1ea0505d5a087de1c6cf4f47bc72ae44b6f966b1ac59873b6d4f32255ad8c758"
       },
       "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with San Francisco Department of Building Inspection (DBI). InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "fl-tampa__work-exempt-and-express-permits",
+      "city": "Tampa",
+      "state": "FL",
+      "county": "Hillsborough",
+      "trade_slug": "roofer",
+      "pack_ids": [
+        "roof.repair",
+        "roof.replacement",
+        "siding.repair",
+        "siding.replacement",
+        "gutter.replacement",
+        "flooring.installation",
+        "carpet.installation",
+        "cabinet_refacing.renovation",
+        "plumbing.repair",
+        "hvac.replacement",
+        "water_heater.replacement",
+        "septic_system.repair"
+      ],
+      "local_building_department": "City of Tampa Construction Services",
+      "ordinance_or_packet": "City of Tampa Construction Services: Work Exempt from Permits (Sec. 5-105.2, Ord. No. 2009-27, as published on tampa.gov; City of Tampa municipal limits only) & Online Express Permits",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "City of Tampa (Sec. 5-105.2) exempts flooring (carpet, vinyl, tile), painting, cabinetwork, shelving, and gutters regardless of cost, roof covering/re-roofing/repair <=500 sq ft, stucco or siding <=500 sq ft, detached sheds <=120 sq ft (maintaining setbacks), and leak/stoppage/septic-cleaning repairs—while offering no-plan-review online Express Permits for water heater replacements, A/C change-outs, and full roofing (emergency repair permit applications due the next working business day; informational summary—verify current local rules directly with Tampa Construction Services).",
+        "es": "La Ciudad de Tampa (Sec. 5-105.2) exime pisos (alfombra, vinilo, loseta), pintura, gabinetes, estantería y canaletas sin importar el costo, techado o reparación de techo <=500 pies cuadrados, estuco o revestimiento <=500 pies cuadrados, cobertizos <=120 pies cuadrados y destape de drenajes o reparación de fugas; ofrece permisos exprés en línea sin revisión de planos para calentadores, cambios de A/C y techos completos (confirme reglas vigentes directamente con Tampa Construction Services)."
+      },
+      "submittal_checklist": [
+        "Use City of Tampa's online Express Permits service for no-plan-review residential scopes including water heater replacements, A/C change-outs, and roofing >500 sq ft",
+        "Submit permit applications within the next working business day when emergency equipment repairs must be performed immediately",
+        "Maintain zoning setbacks even on permit-exempt detached sheds <=120 sq ft"
+      ],
+      "technical_rules": [
+        "Building exemptions (Sec. 5-105.2): floor coverings (carpet, vinyl, tile), painting, wallpapering, cabinetwork, shelving, and gutters (any cost); roof covering/re-roofing/repair <=500 sq ft; stucco or siding <=500 sq ft; detached sheds <=120 sq ft",
+        "Plumbing & mechanical exemptions: stopping leaks, unstopping sewers/drains, repairing faucets/valves, or cleaning a septic tank within property lines without replacing defective traps/pipes; portable HVAC units and replacement parts not altering approval",
+        "Express Permits (no plan review required): water heater replacement, A/C change-out, and roofing; emergency repairs require permit filing within the next working business day"
+      ],
+      "prohibited_areas": [
+        "Exemptions under City of Tampa Sec. 5-105.2 apply within City of Tampa limits only and do not authorize work violating the City of Tampa Code, zoning setbacks, or the Florida Building Code (including applicable roof-replacement code compliance rules)."
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "tampa_fl_work_exempt_and_express_permits",
+          "quote": "Floor covering (carpet, vinyl, tile, etc.), painting, wallpapering, cabinetwork, furnishings, decorations, shelving and gutters do not require a building permit regardless of the cost of the work."
+        },
+        {
+          "source_id": "tampa_fl_work_exempt_and_express_permits",
+          "quote": "The installation of a new roof covering, or the recovering, re-roofing, or repairing of an existing roof covering, either of which is five hundred (500) square feet or less."
+        },
+        {
+          "source_id": "tampa_fl_work_exempt_and_express_permits",
+          "quote": "The application of stucco or siding provided such application covers an area, not in excess of five hundred (500) square feet."
+        },
+        {
+          "source_id": "tampa_fl_work_exempt_and_express_permits",
+          "quote": "Where equipment requirements and repairs must be performed in an emergency situation, the permit application shall be submitted within the next working business day to the building official."
+        },
+        {
+          "source_id": "tampa_fl_work_exempt_and_express_permits",
+          "quote": "Many projects do not require plan review (e.g. water heater replacement, A/C change-out, roofing, etc.) The permits issued for these projects can be obtained by using our Express Permits service."
+        }
+      ],
+      "source_urls": [
+        "https://www.tampa.gov/construction-services/how-do-i"
+      ],
+      "capture_sha256s": {
+        "tampa_fl_work_exempt_and_express_permits": "902f33784aa7d5c0d54d73402d1ab081bc434370d66feea3f7ab36d0744c7110"
+      },
+      "public_disclaimer": "Informational summary of dated public-record municipal permit guidance only; not legal advice. Local rules and exemptions can change — confirm current permit requirements directly with your local building department. InstaBids does not check, verify, or require contractor licenses or insurance.",
       "license": "CC-BY-4.0"
     },
     {

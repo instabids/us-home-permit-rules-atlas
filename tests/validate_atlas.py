@@ -10,7 +10,6 @@ ROOT = Path(__file__).resolve().parent.parent
 HELD_STATES = {"UT", "NJ", "CT", "RI", "ID"}
 EXCLUDED_OVERLAYS = {
     "az-phoenix__work-exempt-from-permit-building-and-electrical",
-    "fl-tampa__work-exempt-and-express-permits",
 }
 
 
@@ -25,12 +24,14 @@ def main() -> int:
 
     doc = json.loads(ov_raw)
     overlays = doc["overlays"]
-    assert doc["total_overlays"] == 75 and len(overlays) == 75
+    assert doc["total_overlays"] == 76 and len(overlays) == 76
     states = {o["state"] for o in overlays}
     cities = {(o["city"], o["state"]) for o in overlays}
     assert len(states) == 46 and "DC" in states and not (states & HELD_STATES), f"Unexpected jurisdictions: {states}"
-    assert len(cities) == 61, f"Expected 61 cities, got {len(cities)}"
-    assert not ({o["overlay_id"] for o in overlays} & EXCLUDED_OVERLAYS), "Excluded overlay present"
+    assert len(cities) == 62, f"Expected 62 cities, got {len(cities)}"
+    ov_ids = {o["overlay_id"] for o in overlays}
+    assert "fl-tampa__work-exempt-and-express-permits" in ov_ids, "Expected Tampa FL overlay live"
+    assert not (ov_ids & EXCLUDED_OVERLAYS), "Excluded overlay present"
 
     for o in overlays:
         assert o["license"] == "CC-BY-4.0"
