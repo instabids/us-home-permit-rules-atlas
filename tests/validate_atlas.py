@@ -9,12 +9,10 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parent.parent
 HELD_STATES = {"UT", "NJ", "CT", "RI", "ID"}
 EXCLUDED_OVERLAYS = {
-    "mt-great-falls__residential-building-and-trade-permits",
-    "mo-independence__asphalt-shingle-reroofing-and-inspections",
-    "ks-manhattan__plumbing-electrical-mechanical-and-curb-cut-permits",
-    "ms-jackson__residential-building-fence-and-mep-permits",
-    "hi-honolulu__residential-reroof-siding-fence-and-emergency-repairs",
-    "mi-detroit__water-and-sewer-service-permits",
+    "in-greenwood__residential-roof-hvac-fence-deck-window-siding",
+    "ky-paducah__residential-building-and-trade-permits",
+    "vt-burlington__short-form-exterior-and-trade-permits",
+    "dc-washington__permitting-process-plats-solar-and-interior",
 }
 
 
@@ -29,11 +27,11 @@ def main() -> int:
 
     doc = json.loads(ov_raw)
     overlays = doc["overlays"]
-    assert doc["total_overlays"] == 47 and len(overlays) == 47
+    assert doc["total_overlays"] == 53 and len(overlays) == 53
     states = {o["state"] for o in overlays}
     cities = {(o["city"], o["state"]) for o in overlays}
-    assert len(states) == 26 and not (states & HELD_STATES), f"Unexpected states: {states}"
-    assert len(cities) == 33, f"Expected 33 cities, got {len(cities)}"
+    assert len(states) == 32 and not (states & HELD_STATES), f"Unexpected states: {states}"
+    assert len(cities) == 39, f"Expected 39 cities, got {len(cities)}"
     assert not ({o["overlay_id"] for o in overlays} & EXCLUDED_OVERLAYS), "Excluded overlay present"
 
     for o in overlays:

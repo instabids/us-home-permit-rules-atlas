@@ -3,7 +3,7 @@
   "license": "CC-BY-4.0",
   "checked_on": "2026-12-28",
   "default_public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with your local building department. InstaBids does not check, verify, or require contractor licenses or insurance.",
-  "total_overlays": 47,
+  "total_overlays": 53,
   "overlays": [
     {
       "overlay_id": "fl-lighthouse-point__artificial-turf",
@@ -2530,6 +2530,335 @@
         "hoover_al_building_permits": "285341e4a80f9de253a4fdf0824c283b07cbcfb2ed964070e781936150981db7"
       },
       "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Hoover Building Inspections Department. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "mt-great-falls__residential-building-and-trade-permits",
+      "city": "Great Falls",
+      "state": "MT",
+      "county": "Cascade",
+      "trade_slug": "kitchen-remodeler",
+      "pack_ids": [
+        "kitchen.renovation",
+        "bathroom.renovation",
+        "electrical_panel.replacement",
+        "plumbing.replacement",
+        "hvac.replacement"
+      ],
+      "local_building_department": "City of Great Falls Planning & Community Development (Building Division)",
+      "ordinance_or_packet": "City of Great Falls Planning & Community Development: Building Division FAQs (2021 IRC & IBC)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Great Falls (adopted 2021 IRC & IBC) requires permits before constructing, enlarging, altering, repairing, moving, demolishing, or replacing regulated building, electrical, gas, mechanical, or plumbing systems, with typical single-family/duplex initial plan review taking 5–10 working days and separate trade permits where applicable.",
+        "es": "Great Falls (códigos IRC e IBC 2021 adoptados) exige permiso antes de construir, ampliar, alterar, reparar, demoler o reemplazar sistemas regulados de construcción, electricidad, gas, mecánica o plomería, con revisión inicial residencial típica de 5 a 10 días hábiles y permisos separados por oficio cuando aplica."
+      },
+      "submittal_checklist": [
+        "Submit complete building/trade plans to Great Falls Building Safety Division (Civic Center Room 112); allow 5–10 working days for initial single-family/duplex plan review",
+        "Confirm which separate trade or right-of-way permits apply when multiple contractors divide project scopes",
+        "Verify all required inspections are completed and signed off before closing out the project"
+      ],
+      "technical_rules": [
+        "Permits required for constructing, enlarging, altering, repairing, moving, demolishing, or replacing regulated building, electrical, gas, mechanical, or plumbing systems (with 2021 IRC/IBC exemptions)",
+        "Initial residential (single-family and duplex) plan review typically takes 5–10 working days once complete plans are submitted",
+        "Homeowner holds ultimate responsibility to confirm permits and inspection approvals are obtained when designating permit filing to a contractor"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "great_falls_mt_building_faqs",
+          "quote": "Residential (single-family and duplex): 5-10 working days"
+        },
+        {
+          "source_id": "great_falls_mt_building_faqs",
+          "quote": "The owner is responsible for the permits, or he or she may designate this responsibility to the contractor. When this happens, the owner should be sure the contractor has obtained all the appropriate permits and that the contractor receives all the inspection approvals."
+        }
+      ],
+      "source_urls": [
+        "https://greatfallsmt.gov/881/Building-Division-FAQs"
+      ],
+      "capture_sha256s": {
+        "great_falls_mt_building_faqs": "a287789d3b23e080c61ad1a6a1dbb386ede8ba429c9ed2ee4391b59ef05350a2"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Great Falls Planning & Community Development (Building Division). InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "mo-independence__asphalt-shingle-reroofing-and-inspections",
+      "city": "Independence",
+      "state": "MO",
+      "county": "Jackson",
+      "trade_slug": "roofer",
+      "pack_ids": [
+        "roof.replacement",
+        "roof.repair"
+      ],
+      "local_building_department": "City of Independence Building Inspections Department",
+      "ordinance_or_packet": "City of Independence Building Inspections Department: Guidelines for Asphalt Shingle Re-Roofing",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Independence requires building permits for re-roofing existing residential dwellings, enforces installation per the adopted International Residential Code Chapter 9 and manufacturer installation instructions, and performs building inspections at two stages to verify code compliance.",
+        "es": "Independence exige permiso de construcción para retejar viviendas existentes, aplica el Capítulo 9 del Código Residencial Internacional adoptado junto con las instrucciones del fabricante y realiza inspecciones en dos etapas para verificar cumplimiento."
+      },
+      "submittal_checklist": [
+        "Obtain a City of Independence building permit prior to re-roofing any existing residential dwelling",
+        "Schedule both required stages of building inspection with Independence Building Inspections to verify code compliance",
+        "Inspect roof flashing (vents, chimneys, vertical walls) and attic sheathing before deciding between localized flashing repair and full re-roof"
+      ],
+      "technical_rules": [
+        "Building permits are required for re-roofing existing dwellings in Independence",
+        "Roofing materials must be installed per adopted IRC Chapter 9 and manufacturer installation instructions",
+        "Two-stage building inspections are performed to verify re-roofing code compliance"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "independence_mo_roofing_pdf",
+          "quote": "Building permits are required for re-roofing existing dwellings."
+        },
+        {
+          "source_id": "independence_mo_roofing_pdf",
+          "quote": "Building inspections are performed at two stages to verify code compliance."
+        },
+        {
+          "source_id": "independence_mo_roofing_pdf",
+          "quote": "Flashing can sometimes be replaced or repaired without"
+        }
+      ],
+      "source_urls": [
+        "https://www.independencemo.gov/sites/default/files/2023-08/Building%20Inspections%20-%20Roofing%20Requirements%20%281%29.pdf"
+      ],
+      "capture_sha256s": {
+        "independence_mo_roofing_pdf": "07d01b54b6fd414ca70ddf07bc4b575d3cad408a49d2e051ccecc3c7f879cb7e"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Independence Building Inspections Department. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "ks-manhattan__plumbing-electrical-mechanical-and-curb-cut-permits",
+      "city": "Manhattan",
+      "state": "KS",
+      "county": "Riley",
+      "trade_slug": "plumber",
+      "pack_ids": [
+        "plumbing.replacement",
+        "plumbing.repair",
+        "water_heater.replacement",
+        "electrical_panel.replacement",
+        "hvac.replacement",
+        "hvac.repair",
+        "concrete.installation"
+      ],
+      "local_building_department": "City of Manhattan Code Services",
+      "ordinance_or_packet": "City of Manhattan Code Services: Additional Permits Info Sheet (Plumbing, Electrical, Mechanical, Curb Cut & Demolition)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Manhattan requires Plumbing permits for water/sewer/drainage/gas piping and water heaters (exempting drain unclogging and fixture/faucet/toilet swaps), Electrical permits for wiring additions/changes (exempting outlet/switch/light-fixture swaps), Mechanical permits for HVAC install/repair/replacement (exempting portable/component parts), Curb Cut permits for widening/adding driveway curb entrances, and Demolition permits for structures >200 sq ft.",
+        "es": "Manhattan exige permisos de plomería para tuberías de agua/drenaje/gas y calentadores (eximiendo destapes y cambios de llaves, lavabos o inodoros), eléctricos para cableado nuevo o modificado (eximiendo contactos, apagadores y luminarias), mecánicos para instalación/cambio de HVAC, permisos de corte de guarnición para ampliar entradas y demolición para estructuras >200 pies cuadrados."
+      },
+      "submittal_checklist": [
+        "Obtain Plumbing, Electrical, or Mechanical permits from Manhattan Code Services before regulated piping, water heater, wiring, or HVAC work",
+        "Include a site plan with cut measurements when applying for a Curb Cut permit to widen or add a driveway entrance",
+        "Notify the State Historical Preservation Office (SHPO) before demolishing structures >200 sq ft in a historic district (demolition cleanup/sewer capping due within 7 days)"
+      ],
+      "technical_rules": [
+        "Plumbing required: installing/altering/repairing/replacing water, sewer, drainage, or gas piping and water heaters; exempt: clearing clogs and replacing washers, faucets, sinks, toilets, tubs, showers, disposals, dishwashers, ranges, dryers",
+        "Electrical required: installing or modifying lighting, heating, or power wiring; exempt: replacing outlets, switches, or minor light fixtures",
+        "Mechanical required: installing, repairing, altering, or replacing HVAC systems; exempt: portable appliances or component parts",
+        "Curb cuts & demolition: curb cut permit + measured site plan required for driveway curb widening; demolition permit required for structures >200 sq ft"
+      ],
+      "prohibited_areas": [
+        "Historic districts or listed historic structures require State Historical Preservation Office (SHPO) authorization before demolition"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "manhattan_ks_permits_pdf",
+          "quote": "Plumbing permits are required for installing, removing,"
+        },
+        {
+          "source_id": "manhattan_ks_permits_pdf",
+          "quote": "gas piping and also for water heating equipment."
+        },
+        {
+          "source_id": "manhattan_ks_permits_pdf",
+          "quote": "Electrical permits are not required for replacing outlets,"
+        },
+        {
+          "source_id": "manhattan_ks_permits_pdf",
+          "quote": "Curb cut permits are required for the widening of a"
+        }
+      ],
+      "source_urls": [
+        "https://www.manhattanks.gov/DocumentCenter/View/24624/Additional-Permits-Info-Sheet?bidId="
+      ],
+      "capture_sha256s": {
+        "manhattan_ks_permits_pdf": "c4e0636b551501983177f1ca7dc1c757988922b29bdd679ef2720d9a1fb998c1"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Manhattan Code Services. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "ms-jackson__residential-building-fence-and-mep-permits",
+      "city": "Jackson",
+      "state": "MS",
+      "county": "Hinds",
+      "trade_slug": "fence-contractor",
+      "pack_ids": [
+        "fence.installation",
+        "electrical_panel.replacement",
+        "hvac.replacement",
+        "plumbing.replacement",
+        "kitchen.renovation"
+      ],
+      "local_building_department": "City of Jackson Office of Code Services (Building Permits Division)",
+      "ordinance_or_packet": "City of Jackson Office of Code Services: Building Permits Division (Adopted NEC, IMC & IPC)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Jackson Office of Code Services issues construction, demolition, and sign permits, explicitly requiring permits for fences and portable storage buildings as well as regulated residential electrical (2017 NEC), mechanical (2018 IMC), and plumbing (2018 IPC) work with required city inspections.",
+        "es": "La Oficina de Servicios de Código de Jackson emite permisos de construcción, demolición y anuncios, exigiendo expresamente permiso para cercas y bodegas portátiles, además de obras residenciales eléctricas (NEC 2017), mecánicas (IMC 2018) y de plomería (IPC 2018) con inspecciones municipales."
+      },
+      "submittal_checklist": [
+        "Submit a Building Permit Application and project plans to Jackson's Building Permits Division before starting construction, fence, or demolition work",
+        "Confirm compliance with Jackson's adopted trade codes (2017 NEC, 2018 IMC with amendments, 2018 IPC with amendments)",
+        "Schedule required city inspections and obtain certificate of occupancy/completion sign-offs"
+      ],
+      "technical_rules": [
+        "Permits required for construction, demolition, fences, tents, satellite dishes, and portable storage buildings",
+        "Adopted trade codes include 2017 National Electrical Code, 2018 International Mechanical Code (with amendments), and 2018 International Plumbing Code (with amendments)"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "jackson_ms_building_permits",
+          "quote": "A permit is also required for fences, tents satellite dishes or portable storage buildings."
+        },
+        {
+          "source_id": "jackson_ms_building_permits",
+          "quote": "The Building Permit is responsible for accepting and reviewing permit applications and plans, issuing permits and certificates of occupancy, and performing inspections."
+        }
+      ],
+      "source_urls": [
+        "https://jacksonms.gov/government/city-departments/planning-and-development/office-of-code-services/building-permits/"
+      ],
+      "capture_sha256s": {
+        "jackson_ms_building_permits": "1723b6692ca8a647c2e8f980e8903c1f7e28eb202a166399a1585fe0f7bd5fb6"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Jackson Office of Code Services (Building Permits Division). InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "hi-honolulu__residential-reroof-siding-fence-and-emergency-repairs",
+      "city": "Honolulu",
+      "state": "HI",
+      "county": "Honolulu",
+      "trade_slug": "roofer",
+      "pack_ids": [
+        "roof.replacement",
+        "roof.repair",
+        "siding.replacement",
+        "siding.repair",
+        "fence.installation",
+        "landscaping.installation"
+      ],
+      "local_building_department": "City and County of Honolulu Department of Planning and Permitting (DPP)",
+      "ordinance_or_packet": "City and County of Honolulu Department of Planning and Permitting (DPP): Permit Exemptions & Emergency Repair FAQs (HNL Build)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Honolulu DPP exempts non-structural residential reroofing (Groups R-3/U), non-structural exterior wall siding installation (not affecting fire protection), fences <=6 ft, and retaining/riprap walls <=30 in (when not on a street corner or in a flood zone), while allowing emergency storm repairs to start immediately if a permit application is filed via HNL Build on the next working day.",
+        "es": "Honolulu DPP exime de permiso el retejado residencial no estructural (grupos R-3/U), revestimiento exterior no estructural sin afectar protección contra fuego, cercas <=6 pies y muros de contención <=30 pulgadas (fuera de esquinas y zonas de inundación), y permite iniciar reparaciones de emergencia si se presenta la solicitud en HNL Build al siguiente día hábil."
+      },
+      "submittal_checklist": [
+        "For emergency repair work begun without a prior permit, submit the building permit application via HNL Build on the next working day after work starts",
+        "Verify emergency repairs do not expand size, height, or area, use similar materials, and do not reduce structural safety",
+        "Check street-corner sight-distance and flood-zone status before relying on the 6-ft fence or 30-in retaining wall exemption"
+      ],
+      "technical_rules": [
+        "Permit-exempt residential (Group R-3/U) work: reroofing not adversely affecting structural components; exterior wall siding not adversely affecting structural components or fire protection",
+        "Permit-exempt outside street corners & flood zones: fences and planter boxes <=6 ft high; retaining walls and riprap walls <=30 in high",
+        "Emergency repair work may begin without a prior permit provided an HNL Build permit application is submitted on the next working day and work meets all safety/code conditions"
+      ],
+      "prohibited_areas": [
+        "Street corners and flood zones are excluded from the 6-ft fence and 30-in retaining wall permit exemptions"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "honolulu_hi_storm_faqs",
+          "quote": "Emergency repair work may commence without a permit provided that a permit application is submitted on the next working day after work begins, and must meet the following conditions:"
+        },
+        {
+          "source_id": "honolulu_hi_storm_faqs",
+          "quote": "Reroofing work that will not adversely affect the structural components for Residential and Accessory (Groups R-3 or U occupancies) uses."
+        },
+        {
+          "source_id": "honolulu_hi_storm_faqs",
+          "quote": "Fences and planter boxes that are not more than 6 feet (1829 mm) in height;"
+        },
+        {
+          "source_id": "honolulu_hi_storm_faqs",
+          "quote": "Retaining walls and riprap walls that are not more than 30 inches (762 mm) in height; or"
+        }
+      ],
+      "source_urls": [
+        "https://www.honolulu.gov/dpp/dpp-storm-response-faqs/"
+      ],
+      "capture_sha256s": {
+        "honolulu_hi_storm_faqs": "519700dabd4cd55023cc6f3cfbdc5f28d4f72e99d366dd1c20ae9f387f873996"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City and County of Honolulu Department of Planning and Permitting (DPP). InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "mi-detroit__water-and-sewer-service-permits",
+      "city": "Detroit",
+      "state": "MI",
+      "county": "Wayne",
+      "trade_slug": "plumber",
+      "pack_ids": [
+        "plumbing.replacement",
+        "plumbing.repair"
+      ],
+      "local_building_department": "City of Detroit Water and Sewerage Department (DWSD)",
+      "ordinance_or_packet": "City of Detroit Water and Sewerage Department (DWSD): Water & Sewer Service Permit Guide",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Detroit Water and Sewerage Department (DWSD) requires Engineering Review and a DWSD Permit before connecting to the city water main or sewer, replacing an existing water service line, reconnecting to a stop box, or modifying city water/sewer assets (which may also require a separate City of Detroit BSEED Plumbing Permit), while simply turning on service shut off at a stop box without disconnection does not require a DWSD permit.",
+        "es": "El Departamento de Agua y Alcantarillado de Detroit (DWSD) exige revisión de ingeniería y permiso DWSD antes de conectarse a la red municipal de agua o drenaje, reemplazar una línea de servicio de agua, reconectarse a la caja de cierre o modificar activos municipales (lo cual también puede requerir un permiso de plomería BSEED de Detroit); reactivar un servicio cerrado sin desconexión no requiere permiso."
+      },
+      "submittal_checklist": [
+        "Apply online for DWSD Permit Engineering Review with a residential sketch before water-tap, water-service replacement, or sewer-tap work",
+        "Verify whether a separate City of Detroit BSEED Plumbing Permit is also required alongside the DWSD permit",
+        "Confirm municipal water/sewer connection standards and split-parcel or abandoned-main tap rules before trenching"
+      ],
+      "technical_rules": [
+        "DWSD Engineering Review & Permit required: connecting to City water main, reconnecting water line to existing stop box, replacing an existing water service line, connecting to City sewer, or adding/modifying City water or sewer assets",
+        "Separate BSEED Plumbing Permit may also be required for projects needing a DWSD Permit",
+        "Exempt: turning on water service that was shut off at the stop box but not disconnected"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "detroit_mi_water_sewer_permit",
+          "quote": "A project requiring a DWSD Permit may also require a City of Detroit Plumbing Permit from BSEED."
+        },
+        {
+          "source_id": "detroit_mi_water_sewer_permit",
+          "quote": "Replacing an existing water service line"
+        },
+        {
+          "source_id": "detroit_mi_water_sewer_permit",
+          "quote": "Connecting to the City’s sewer"
+        },
+        {
+          "source_id": "detroit_mi_water_sewer_permit",
+          "quote": "Adding to or modifying the City’s water or sewer assets (for example, rerouting a public sewer for a building addition)"
+        }
+      ],
+      "source_urls": [
+        "https://detroitmi.gov/departments/detroit-water-and-sewerage-department/dwsd-customer-service/request-dwsd-permit"
+      ],
+      "capture_sha256s": {
+        "detroit_mi_water_sewer_permit": "40774d0018d59ae4081351beeb36dedc2c0cc2bc66cc566d8fa76286a6eb98a3"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Detroit Water and Sewerage Department (DWSD). InstaBids does not check, verify, or require contractor licenses or insurance.",
       "license": "CC-BY-4.0"
     }
   ]
