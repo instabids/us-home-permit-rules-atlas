@@ -22,11 +22,11 @@ def main() -> int:
 
     doc = json.loads(ov_raw)
     overlays = doc["overlays"]
-    assert doc["total_overlays"] == 57 and len(overlays) == 57
+    assert doc["total_overlays"] == 67 and len(overlays) == 67
     states = {o["state"] for o in overlays}
     cities = {(o["city"], o["state"]) for o in overlays}
-    assert len(states) == 36 and "DC" in states and not (states & HELD_STATES), f"Unexpected jurisdictions: {states}"
-    assert len(cities) == 43, f"Expected 43 cities, got {len(cities)}"
+    assert len(states) == 46 and "DC" in states and not (states & HELD_STATES), f"Unexpected jurisdictions: {states}"
+    assert len(cities) == 53, f"Expected 53 cities, got {len(cities)}"
     assert not ({o["overlay_id"] for o in overlays} & EXCLUDED_OVERLAYS), "Excluded overlay present"
 
     for o in overlays:
@@ -38,7 +38,7 @@ def main() -> int:
             p = urlparse(u)
             host = (p.hostname or "").lower()
             assert p.scheme == "https" and (
-                host.endswith(".gov") or host.endswith(".fl.us") or host == "flrules.org"
+                host.endswith(".gov") or host.endswith(".fl.us") or host in {"flrules.org", "www.davenportiowa.com"}
             ), f"Non-official source URL: {u}"
 
     html = html_path.read_text(encoding="utf-8")

@@ -3,7 +3,7 @@
   "license": "CC-BY-4.0",
   "checked_on": "2026-12-28",
   "default_public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with your local building department. InstaBids does not check, verify, or require contractor licenses or insurance.",
-  "total_overlays": 57,
+  "total_overlays": 67,
   "overlays": [
     {
       "overlay_id": "fl-lighthouse-point__artificial-turf",
@@ -3090,6 +3090,647 @@
         "dc_dob_work_not_requiring_permit": "8fca4fbee24fc7070c136e9bbc8a364b31576902880b575aeb1ec90b6a293888"
       },
       "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with District of Columbia Department of Buildings (DOB). InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "ak-ketchikan__building-permit-basics-and-2021-codes",
+      "city": "Ketchikan",
+      "state": "AK",
+      "county": "Ketchikan Gateway",
+      "trade_slug": "deck-builder",
+      "pack_ids": [
+        "deck.installation",
+        "kitchen.renovation",
+        "bathroom.renovation",
+        "electrical_panel.replacement",
+        "plumbing.replacement",
+        "hvac.replacement"
+      ],
+      "local_building_department": "City of Ketchikan Public Works Building Division",
+      "ordinance_or_packet": "City of Ketchikan Public Works Building Division: Building Permit Basics Handout (Ord. 2005 § 1, 2025 — 2021 IBC/IRC/UPC/IMC/IECC & 2020 NEC)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "City of Ketchikan requires building permits for new structures, additions, remodels, decks, stairways, and electrical/plumbing/mechanical trade work under the 2021 IBC/IRC/UPC/IMC and 2020 NEC; because City and Borough functions are not consolidated, applications go first to Ketchikan Gateway Borough Planning & Community Development for zoning approval before City Building Division review (typical residential turnaround: six to ten working days; informational summary—verify current local rules directly with the building office).",
+        "es": "La Ciudad de Ketchikan exige permisos de construcción para estructuras nuevas, ampliaciones, remodelaciones, tarimas, escaleras y trabajos eléctricos, de plomería y mecánica bajo los códigos 2021 IBC/IRC/UPC/IMC y 2020 NEC; las solicitudes pasan primero por aprobación de zonificación del Ketchikan Gateway Borough antes de la revisión municipal (plazo residencial típico de seis a diez días hábiles; confirme reglas vigentes directamente con la oficina local)."
+      },
+      "submittal_checklist": [
+        "Submit completed building permit application with Ketchikan Gateway Borough (KGB) zoning permit application and scaled construction documents first",
+        "Receive KGB Planning & Community Development land-use/zoning approval before City of Ketchikan Building Division begins building permit plan review",
+        "Allow 6 to 10 working days on average for residential plan review; simple trade permits such as electrical service upgrades not requiring plan review are expedited"
+      ],
+      "technical_rules": [
+        "Required work: new structures, additions, remodels, decks, stairways, and electrical, plumbing, and mechanical trade work",
+        "Two-agency workflow: KGB Planning & Community Development handles zoning, height, setbacks, and lot coverage while City of Ketchikan Building Division enforces building codes",
+        "Adopted codes: 2021 IRC (1- and 2-family homes), 2021 IBC, 2020 NEC, 2021 UPC, 2021 IMC, 2021 IECC, 2021 IFC, and 2021 IEBC with local amendments"
+      ],
+      "prohibited_areas": [
+        "KGB zoning approval for land use, height, setbacks, and lot coverage is required before a City building permit can be authorized"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "ketchikan_ak_building_permit_basics",
+          "quote": "Typically, new structures, additions, remodels, decks, stairways and other trade work (electrical, plumbing & mechanical) require building permits."
+        },
+        {
+          "source_id": "ketchikan_ak_building_permit_basics",
+          "quote": "It is necessary to receive zoning approval for the land use before the building can be approved."
+        },
+        {
+          "source_id": "ketchikan_ak_building_permit_basics",
+          "quote": "The average residential permit is complete within six to ten working days from the time the Building Division Staff receives the submitted documents from KGB Planning and Community Development office."
+        },
+        {
+          "source_id": "ketchikan_ak_building_permit_basics",
+          "quote": "Trade permits, such as electrical service upgrades, not requiring plan review will be expedited."
+        }
+      ],
+      "source_urls": [
+        "https://www.ketchikan.gov/media/BuildingPermitApplications%20/Building%20Permit%20Basics%20Handout.pdf"
+      ],
+      "capture_sha256s": {
+        "ketchikan_ak_building_permit_basics": "d0fd40a1c85da4981f5e3dc082e808ad5c9c402897e4a01393c45b379913a965"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Ketchikan Public Works Building Division. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "de-dover__building-plumbing-and-mechanical-permits",
+      "city": "Dover",
+      "state": "DE",
+      "county": "Kent",
+      "trade_slug": "roofer",
+      "pack_ids": [
+        "roof.replacement",
+        "siding.replacement",
+        "windows_and_doors.replacement",
+        "fence.installation",
+        "swimming_pool.installation",
+        "hvac.replacement",
+        "plumbing.replacement",
+        "water_heater.replacement",
+        "residential_solar.installation",
+        "chimney.repair"
+      ],
+      "local_building_department": "City of Dover Department of Inspections & Planning",
+      "ordinance_or_packet": "City of Dover Department of Inspections & Planning: Permits Are Needed For Brochure (Section 105 Building, Plumbing & Mechanical)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "City of Dover requires building permits for siding, roofing when replacing any roof sheathing or changing roofing material, windows and exterior doors, decks, fences, pools/hot tubs >24 inches deep, elevated patios >7 3/4 inches, and sheds, plus mechanical permits for HVAC, chimneys, gas fireplaces, and solar panels—while exempting finish work (painting, tiling, carpeting, cabinets, countertops) and direct replacement of existing plumbing fixtures/hot water heaters (informational summary—verify current local rules directly with City of Dover Inspections & Planning).",
+        "es": "La Ciudad de Dover exige permisos de construcción para revestimiento, techado al reemplazar madera de cubierta o cambiar de material, ventanas y puertas exteriores, tarimas, cercas, albercas/jacuzzis de más de 24 pulgadas, patios elevados de más de 7 3/4 pulgadas y cobertizos, además de permisos mecánicos para HVAC, chimeneas y paneles solares; exime acabados menores y reemplazo directo de muebles de plomería o calentadores (confirme reglas vigentes directamente con la oficina local)."
+      },
+      "submittal_checklist": [
+        "Apply to City of Dover Department of Inspections & Planning before starting building, plumbing, or mechanical work",
+        "Confirm whether roofing replaces any sheathing or changes material (e.g., wood to asphalt shingles), which triggers a building permit",
+        "Pull a Mechanical Permit for HVAC heating/cooling replacements, gas fireplaces, chimneys, and residential solar panel installations"
+      ],
+      "technical_rules": [
+        "Building permit required: siding, roofing (when replacing any sheathing or changing roofing material), windows & exterior doors, decks, fences, sheds, pools/hot tubs >24 inches deep, elevated patios >7 3/4 inches, and structural renovations",
+        "Plumbing permit exempt: replacement of an existing fixture, equipment, or related piping including hot water heaters and water conditioning systems, plus clearing stoppages or stopping leaks without concealed pipe replacement",
+        "Mechanical permit required: new installations, replacement, alteration, removal, or conversion of HVAC appliances/systems, gas fireplaces, chimneys, and solar panel installations",
+        "Building permit exempt: painting, papering, tiling, carpeting, cabinets, countertops, similar finish work, and movable partitions <=5 ft 9 in high"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "dover_de_permits_needed_for",
+          "quote": "Roofing - when replacing any of the roof sheathing or when changing the roofing material (i.e. wood to asphalt shingles)"
+        },
+        {
+          "source_id": "dover_de_permits_needed_for",
+          "quote": "New installations, replacement, alteration of, removal or conversion of any Heating or Cooling Appliance or Mechanical System, Gas fireplaces, Chimneys, and Solar Panel installations."
+        },
+        {
+          "source_id": "dover_de_permits_needed_for",
+          "quote": "the replacement of an existing fixture, piece of equipment or related piping, including hot water heaters and water conditioning systems."
+        },
+        {
+          "source_id": "dover_de_permits_needed_for",
+          "quote": "Permits are not needed for – Painting, papering, tiling, carpeting, cabinets, countertops and similar finish work"
+        }
+      ],
+      "source_urls": [
+        "https://www.cityofdover.gov/media/Planning%20and%20Inspections/Forms%20and%20Brochures/Brochures/Permits%20Are%20Needed%20For"
+      ],
+      "capture_sha256s": {
+        "dover_de_permits_needed_for": "6348b76c4e9217db3d20885bce21fef750e4c5194a275fcd64a0cf7974981ea0"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Dover Department of Inspections & Planning. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "ia-davenport__building-and-trade-permit-exemptions",
+      "city": "Davenport",
+      "state": "IA",
+      "county": "Scott",
+      "trade_slug": "fence-contractor",
+      "pack_ids": [
+        "fence.installation",
+        "deck.installation",
+        "roof.replacement",
+        "siding.replacement",
+        "windows_and_doors.replacement",
+        "swimming_pool.installation",
+        "concrete.installation",
+        "electrical_panel.replacement",
+        "plumbing.replacement",
+        "hvac.replacement"
+      ],
+      "local_building_department": "City of Davenport Building & Land Development",
+      "ordinance_or_packet": "City of Davenport Building & Land Development: What Does/Does Not Require a Permit",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "City of Davenport requires permits for general building improvements (additions, decks, garages, pools, remodels, roofing, siding, windows), all mechanical/plumbing/electrical installations and improvements, driveways, fences >6 ft, retaining walls >4 ft, and water/sewer lines—while exempting residential fences <=6 ft, retaining walls <=4 ft, sheds <=120 sq ft, detached ground-level decks/walks <=30 inches high not serving a door, and painting/carpet/flooring finishes (informational summary—verify current local rules directly with Davenport Building & Land Development).",
+        "es": "La Ciudad de Davenport exige permisos para mejoras generales de construcción (ampliaciones, tarimas, cocheras, albercas, remodelaciones, techos, revestimiento y ventanas), toda instalación o mejora mecánica, de plomería y eléctrica, accesos vehiculares, cercas mayores a 6 pies, muros de contención mayores a 4 pies y líneas de agua o drenaje; exime cercas residenciales <=6 pies, muros <=4 pies, cobertizos <=120 pies cuadrados, plataformas independientes <=30 pulgadas y acabados de pintura o piso (confirme reglas vigentes directamente con la oficina local)."
+      },
+      "submittal_checklist": [
+        "Apply through City of Davenport Building & Land Development before starting general building, roofing, siding, window, deck, driveway, or MEP trade projects",
+        "Check zoning setbacks, floodplain status, and right-of-way rules (including dumpster/pod placement in ROW) even on permit-exempt yard structures",
+        "Verify pool fencing/enclosure requirements on prefabricated pools <24 inches deep"
+      ],
+      "technical_rules": [
+        "Permits required: additions, decks, fireplaces, garages, pools, remodels, roofing, siding, windows, all MEP work, driveways, fences >6 ft, retaining walls >4 ft, sewer lines, and water lines",
+        "Permits NOT required: residential fences <=6 ft, retaining walls <=4 ft (not supporting surcharge or flammable liquids; plus wood/landscape timber walls), detached sheds <=120 sq ft complying with zoning setbacks",
+        "Permits NOT required: detached platforms, decks, walks, and driveways <=30 inches above grade not serving a door and not over a basement/story, plus painting, papering, carpet, and resilient flooring"
+      ],
+      "prohibited_areas": [
+        "Additional requirements and permit applications apply for properties in a floodplain or disturbing more than one acre of land, and dumpsters/pods in right-of-way require a permit"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "davenport_ia_what_requires_permit",
+          "quote": "Fences on residential property not over six feet high."
+        },
+        {
+          "source_id": "davenport_ia_what_requires_permit",
+          "quote": "Retaining walls which are not over four feet in height measured from the bottom of the footing to the top of the wall, unless supporting a surcharge or impounding flammable liquids; any wood or landscape timber walls."
+        },
+        {
+          "source_id": "davenport_ia_what_requires_permit",
+          "quote": "Platforms, decks, walks and driveways on private property that do no serve a door and are not more than 30 inches above grade and is not attached to a structure, and not over any basement or story below."
+        },
+        {
+          "source_id": "davenport_ia_what_requires_permit",
+          "quote": "Painting, papering, carpet, resilient flooring and similar finish work."
+        }
+      ],
+      "source_urls": [
+        "https://www.davenportiowa.com/our_community/building_land_development/what_does_does_not_requires_a_permit__"
+      ],
+      "capture_sha256s": {
+        "davenport_ia_what_requires_permit": "184ac62cf22d5f770ac3b956d94cec94be3b0b6ea263f6e3f13186c20b0238d7"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Davenport Building & Land Development. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "me-bangor__building-and-trade-permits",
+      "city": "Bangor",
+      "state": "ME",
+      "county": "Penobscot",
+      "trade_slug": "kitchen-remodeler",
+      "pack_ids": [
+        "deck.installation",
+        "fence.installation",
+        "swimming_pool.installation",
+        "water_heater.replacement",
+        "kitchen.renovation",
+        "bathroom.renovation",
+        "electrical_panel.replacement",
+        "plumbing.replacement",
+        "hvac.replacement"
+      ],
+      "local_building_department": "City of Bangor Code Enforcement Office",
+      "ordinance_or_packet": "City of Bangor Code Enforcement Office: Building Permit Information",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "City of Bangor Code Enforcement requires building and trade permits before starting construction on new buildings, bedroom/bathroom additions, residential decks, garages, fences, fireplaces, pools, water heaters, basement/garage/kitchen renovations, and electrical, plumbing, or HVAC systems, with on-site inspections scheduled through the Code Office (informational summary—verify current local rules directly with Bangor Code Enforcement).",
+        "es": "La Oficina de Cumplimiento de Códigos de Bangor exige permisos antes de iniciar obra en edificaciones nuevas, ampliaciones de recámaras o baños, tarimas, cocheras, cercas, chimeneas, albercas, calentadores de agua, remodelaciones de sótano/cochera/cocina y sistemas eléctricos, de plomería o HVAC, con inspecciones en sitio coordinadas con la oficina municipal (confirme reglas vigentes directamente con Bangor Code Enforcement)."
+      },
+      "submittal_checklist": [
+        "Contact City of Bangor Code Enforcement Office and submit a Building Permit Application with drawings/specifications before starting work",
+        "Confirm separate trade permit requirements for electrical, plumbing, and HVAC installations",
+        "Coordinate required on-site inspection visits with the Bangor Code Office"
+      ],
+      "technical_rules": [
+        "Permits typically required for additions (bedrooms, bathrooms, family rooms) and renovations (garage conversions, basement finishes, kitchen expansions)",
+        "Permits typically required for residential decks, garages, fences, fireplaces, pools, and water heaters",
+        "Permits typically required for electrical systems, plumbing systems, and HVAC heating/ventilating/air-conditioning systems"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "bangor_me_building_permit_info",
+          "quote": "A building permit gives you legal permission to start construction of a building project in accordance with approved drawings and specifications."
+        },
+        {
+          "source_id": "bangor_me_building_permit_info",
+          "quote": "Residential work (decks, garages, fences, fireplaces, pools, water heaters, etc.)"
+        },
+        {
+          "source_id": "bangor_me_building_permit_info",
+          "quote": "Renovations (garage conversions, basement furnishings, kitchen expansions, etc.)"
+        },
+        {
+          "source_id": "bangor_me_building_permit_info",
+          "quote": "On-site inspection may be required as part of the process. The Code Office will let you know when and work with you to schedule a visit."
+        }
+      ],
+      "source_urls": [
+        "https://www.bangormaine.gov/201/Building-Permit-Information"
+      ],
+      "capture_sha256s": {
+        "bangor_me_building_permit_info": "ed62ff927a6ddd2f3d2b5e3e9caa06e563e8308b5a27b986443be180a07ae934"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Bangor Code Enforcement Office. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "ne-norfolk__residential-permit-required-and-exempt-list",
+      "city": "Norfolk",
+      "state": "NE",
+      "county": "Madison",
+      "trade_slug": "roofer",
+      "pack_ids": [
+        "roof.replacement",
+        "deck.installation",
+        "siding.replacement",
+        "windows_and_doors.replacement",
+        "fence.installation",
+        "electrical_panel.replacement",
+        "plumbing.replacement",
+        "hvac.replacement",
+        "water_heater.replacement",
+        "septic_system.repair",
+        "concrete.installation",
+        "countertop.installation"
+      ],
+      "local_building_department": "City of Norfolk Planning & Development Building Services",
+      "ordinance_or_packet": "City of Norfolk Planning & Development Building Services: Residential Projects That Require Permits & Exempt List (Rev 2019)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "City of Norfolk publishes a direct two-column residential permit matrix requiring permits for reroofing, decks, detached buildings >64 sq ft, fences >4 ft, furnace/water heater replacement, electrical panel changes, wiring/outlets, relocating plumbing fixtures, septic systems, basement finishes, and enlarged window/door openings (noting bedroom windows must meet egress standards)—while exempting same-opening windows/doors, re-siding, fences <=4 ft, on-grade concrete patios, replacement driveways/garage floors, kitchen/bath cabinets and countertops, and painting/flooring (informational summary—verify current local rules directly with Norfolk Building Services).",
+        "es": "La Ciudad de Norfolk publica una matriz residencial directa que exige permiso para cambio de techo, tarimas, cobertizos mayores a 64 pies cuadrados, cercas mayores a 4 pies, reemplazo de caldera o calentador de agua, cambio de tablero eléctrico, reubicación de plomería, sistemas sépticos, acabado de sótanos y ampliación de vanos de ventanas o puertas (con requisitos de salida de emergencia en recámaras); exime ventanas/puertas del mismo tamaño, revestimiento, cercas <=4 pies, patios de concreto a nivel, accesos vehiculares de reemplazo, gabinetes, cubiertas y pintura (confirme reglas vigentes directamente con Norfolk Building Services)."
+      },
+      "submittal_checklist": [
+        "Apply with City of Norfolk Planning & Development Building Services before starting regulated residential work",
+        "Verify bedroom replacement windows meet egress standards even when fitting an existing opening",
+        "Schedule required municipal inspections for structural, roofing, deck, electrical panel, HVAC/water heater, and plumbing-relocation work"
+      ],
+      "technical_rules": [
+        "Permit & inspection required: reroofing, decks, detached buildings >64 sq ft, fences >4 ft high, furnace or water heater replacement, electrical panel change, adding switches/outlets, changing plumbing fixture locations, septic systems, finished basements, structural repairs, and new/enlarged window or door openings",
+        "No permit required: replacement windows/doors fitting existing openings, re-siding, fences <=4 ft high, on-grade concrete patios, replacement driveways & garage floors, kitchen/bathroom cabinets, kitchen countertops/sinks, bathroom plumbing fixture swaps, replacing electrical fixtures/outlets/switches, painting, and floor coverings"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "norfolk_ne_residential_permits",
+          "quote": "Construction or Placement of Any Detached Building Greater Than 64 Square Feet"
+        },
+        {
+          "source_id": "norfolk_ne_residential_permits",
+          "quote": "Installation of Windows Which Require: (NOTE: Replacement Bedroom Windows Must Meet Egress Standards)"
+        },
+        {
+          "source_id": "norfolk_ne_residential_permits",
+          "quote": "Replacement of Windows Which Fit in Existing Opening"
+        },
+        {
+          "source_id": "norfolk_ne_residential_permits",
+          "quote": "Fences Which Are 4 Feet or Less in Height"
+        },
+        {
+          "source_id": "norfolk_ne_residential_permits",
+          "quote": "On-Grade Concrete Patio"
+        }
+      ],
+      "source_urls": [
+        "https://norfolkne.gov/assets/site/documentcentral/planning/building-services-info-sheets/residential-projects-that-require-permits.pdf"
+      ],
+      "capture_sha256s": {
+        "norfolk_ne_residential_permits": "601e6fe607ab5580a4daa598ed03b18ff47e3fdd51612ae1fc9cb4818823f88c"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Norfolk Planning & Development Building Services. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "nh-concord__residential-permit-guide-and-exemptions",
+      "city": "Concord",
+      "state": "NH",
+      "county": "Merrimack",
+      "trade_slug": "deck-builder",
+      "pack_ids": [
+        "deck.installation",
+        "roof.replacement",
+        "siding.replacement",
+        "windows_and_doors.replacement",
+        "fence.installation",
+        "swimming_pool.installation",
+        "residential_solar.installation",
+        "kitchen.renovation",
+        "countertop.installation",
+        "electrical_panel.replacement",
+        "plumbing.replacement",
+        "hvac.replacement"
+      ],
+      "local_building_department": "City of Concord Code Administration",
+      "ordinance_or_packet": "City of Concord Code Administration: Residential Building Permit Application Guide (V17)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "City of Concord requires building permits via its Citizen Self Service portal for structural alterations, electrical/plumbing/gas/mechanical systems, new habitable living space, egress changes, replacing kitchen cabinets or countertops, pools, decks, porches, sheds >60 sq ft, garages, generators, and solar arrays—while exempting sheds <=60 sq ft, retaining walls <=4 ft, painting/tiling/carpeting, pools <24 inches deep, nonstructural roof coverings/siding, replacement windows, and fences up to 7 ft tall (informational summary—verify current local rules directly with Concord Code Administration).",
+        "es": "La Ciudad de Concord exige permisos de construcción mediante su portal Citizen Self Service para cambios estructurales, instalaciones eléctricas/plomería/gas/mecánica, nuevos espacios habitables, cambio de gabinetes o cubiertas de cocina, albercas, tarimas, cobertizos >60 pies cuadrados, generadores y paneles solares; exime cobertizos <=60 pies cuadrados, muros <=4 pies, pintura/piso, albercas <24 pulgadas, techos/revestimiento no estructurales, ventanas de reemplazo y cercas de hasta 7 pies (confirme reglas vigentes directamente con Concord Code Administration)."
+      },
+      "submittal_checklist": [
+        "Apply online through City of Concord's Citizen Self Service Application Portal and attach required Appendix A plans/worksheets (deck, porch, shed, pool, solar, or finished basement)",
+        "Verify Concord Zoning Ordinance setbacks for accessory structures, pools, sheds, and solar collection systems",
+        "Confirm demolition permit review if demolishing >500 sq ft of a building constructed >50 years ago (may take up to 60 days)"
+      ],
+      "technical_rules": [
+        "Permits required: structural alterations, electrical/plumbing/gas/mechanical systems, new habitable space, egress changes, replacing kitchen cabinets or countertops, above/in-ground pools, decks, porches, sheds >60 sq ft, garages, generators, and solar arrays",
+        "Permits NOT required: accessory structures/sheds <=60 sq ft, retaining walls <=4 ft, painting/papering/tiling/carpeting, pools <24 inches deep, nonstructural roof coverings and nonstructural siding, replacement windows, window awnings <=54 inches, and fences up to 7 ft tall"
+      ],
+      "prohibited_areas": [
+        "All proposed work (including permit-exempt accessory buildings, pools, sheds, and solar systems) must comply with Concord Zoning Ordinance Article 28 setbacks and State DES rules"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "concord_nh_residential_permit_guide",
+          "quote": "Replacing kitchen cabinets or countertops."
+        },
+        {
+          "source_id": "concord_nh_residential_permit_guide",
+          "quote": "Accessory structures and sheds no larger than 60 square feet;"
+        },
+        {
+          "source_id": "concord_nh_residential_permit_guide",
+          "quote": "Nonstructural roof coverings and nonstructural exterior building siding;"
+        },
+        {
+          "source_id": "concord_nh_residential_permit_guide",
+          "quote": "Fences up to 7 feet tall."
+        }
+      ],
+      "source_urls": [
+        "https://www.concordnh.gov/DocumentCenter/View/1197/Residential-Building-Permit-Requirements-V17?bidId="
+      ],
+      "capture_sha256s": {
+        "concord_nh_residential_permit_guide": "9ca8165a877767c9feb1fe1990303d555a276127357f23c46780a6d5bfd45e74"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Concord Code Administration. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "sd-watertown__accessory-structures-setbacks-and-state-mep",
+      "city": "Watertown",
+      "state": "SD",
+      "county": "Codington",
+      "trade_slug": "deck-builder",
+      "pack_ids": [
+        "deck.installation",
+        "concrete.installation",
+        "swimming_pool.installation",
+        "electrical_panel.replacement",
+        "plumbing.replacement",
+        "siding.replacement",
+        "roof.replacement"
+      ],
+      "local_building_department": "City of Watertown Community Development",
+      "ordinance_or_packet": "City of Watertown Community Development: Residential Accessory Structures Submittal & Inspection Guide",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "City of Watertown requires building permits with scaled site/foundation/framing plans for residential accessory structures (matching primary-home siding and roofing materials; 4-ft side/rear setbacks <=240 sq ft or 9-ft >240 sq ft; 10-ft/30-ft lakeshore setbacks on Lake Kampeska and Lake Pelican) and separate South Dakota State Electrical & Plumbing Commission permits/inspections scheduled at least 72 hours in advance—while exempting setback-compliant pergolas, terraces, and prefabricated structures <=40 sq ft (informational summary—verify current local rules directly with Watertown Community Development).",
+        "es": "La Ciudad de Watertown exige permisos de construcción con planos a escala para estructuras accesorias residenciales (con revestimiento y techado similar al de la vivienda principal y retiros de 4 o 9 pies según superficie) más permisos e inspecciones separadas de las comisiones estatales eléctricas y de plomería de Dakota del Sur con al menos 72 horas de anticipación; exime pérgolas, terrazas y prefabricados <=40 pies cuadrados que cumplan retiros (confirme reglas vigentes directamente con Watertown Community Development)."
+      },
+      "submittal_checklist": [
+        "Submit Building Permit Application, dimensioned site plan or Certificate of Survey, and scaled foundation/floor/elevation/cross-section drawings",
+        "Pull separate South Dakota State Electrical Commission and State Plumbing Commission permits if electrical or plumbing work is included, and schedule State inspections at least 72 hours in advance",
+        "Request City footing, foundation, framing, and final inspections online via Watertown's OpenGov portal"
+      ],
+      "technical_rules": [
+        "Building permit required for all residential accessory structures (siding and roofing material must be similar to primary structure; metal-clad or vinyl-covered storage canopies are prohibited)",
+        "Setbacks: <=240 sq ft requires 25-ft front, 4-ft side/rear, 12-ft max height; >240 sq ft requires 25-ft front, 9-ft side/rear, 24-ft peak height; structures may not sit over easements",
+        "Exempt when meeting >240 sq ft setbacks: permanent sports/recreational improvements (pergolas, terraces, pools exempt under Ch. 21.79) and prefabricated structures <=40 sq ft",
+        "Inspections: City Site/Footing (before concrete), Foundation (before backfill), Framing, and Final + State Electrical/Plumbing inspections scheduled >=72 hours ahead"
+      ],
+      "prohibited_areas": [
+        "Structures may not be located in or over an easement; metal-clad or vinyl-covered storage canopies are prohibited; residential dwelling is prohibited in accessory buildings"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "watertown_sd_accessory_structures_pdf",
+          "quote": "Separate Electrical and Plumbing Permits, if applicable, are required through the State Electrical Commission"
+        },
+        {
+          "source_id": "watertown_sd_accessory_structures_pdf",
+          "quote": "Accessory structures shall have siding and roofing material of a type similar to that of the primary structure as approved by the Building Official."
+        },
+        {
+          "source_id": "watertown_sd_accessory_structures_pdf",
+          "quote": "Structures shall not be located in or over an easement."
+        },
+        {
+          "source_id": "watertown_sd_accessory_structures_pdf",
+          "quote": "Additional inspections for plumbing and electrical work may be required by the State. Please schedule State inspections at least 72 hours in advance."
+        }
+      ],
+      "source_urls": [
+        "https://www.watertownsd.gov/DocumentCenter/View/1628/Residential-Accessory-Structures"
+      ],
+      "capture_sha256s": {
+        "watertown_sd_accessory_structures_pdf": "383e2b55597c2a7d7b75d5cb02e404948afa0737f55266e9254de38d9d838d94"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Watertown Community Development. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "tn-nashville__residential-building-permit-procedures",
+      "city": "Nashville",
+      "state": "TN",
+      "county": "Davidson",
+      "trade_slug": "roofer",
+      "pack_ids": [
+        "roof.replacement",
+        "roof.repair",
+        "siding.replacement",
+        "deck.installation",
+        "swimming_pool.installation",
+        "residential_solar.installation",
+        "chimney.repair",
+        "kitchen.renovation",
+        "bathroom.renovation",
+        "septic_system.repair"
+      ],
+      "local_building_department": "Metro Nashville & Davidson County Department of Codes & Building Safety",
+      "ordinance_or_packet": "Metro Nashville & Davidson County Department of Codes & Building Safety: Residential Building Permit Procedures",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Metro Nashville requires residential building permits for new construction, additions, decks/porches/sheds >=100 sq ft, swimming pools (with a 48-inch high barrier or fence), basement/garage/attic habitable conversions, installing siding, roofing, fireplaces, or solar panels, and structural repairs—while exempting normal maintenance repairs including painting, floor finishing, window/door glazing, minor chimney/stair/porch repairs, and existing roof repairs not exceeding 33 percent of roof area (informational summary—verify current local rules directly with Metro Nashville Codes).",
+        "es": "Metro Nashville exige permisos residenciales para obra nueva, ampliaciones, tarimas/porches/cobertizos >=100 pies cuadrados, albercas (con barrera o cerca de 48 pulgadas), conversiones de sótano/ático/cochera a espacio habitable, instalación de revestimiento, techos, chimeneas o paneles solares y reparaciones estructurales; exime mantenimiento normal como pintura, pisos, reparaciones menores de chimenea/escaleras y reparaciones de techo que no superen el 33% de su superficie (confirme reglas vigentes directamente con Metro Nashville Codes)."
+      },
+      "submittal_checklist": [
+        "Submit Residential Permit Application plus Site Plan showing distances to property lines, existing structures, and easements (a Mortgage Loan Survey often works for a site plan)",
+        "Include elevation drawings for added height or new detached accessory structures, and floor plans for renovations or additions",
+        "Obtain Metropolitan Health Department approval prior to permit issuance on properties served by a private septic system"
+      ],
+      "technical_rules": [
+        "Permit required: accessory structures >=100 sq ft (garages, carports, patio covers, decks, porches, portable storage buildings), pools (requiring 48-inch high barrier/fence), habitable conversions, installing siding/roofing/fireplaces/solar panels, structural alterations, and demolition",
+        "Normal maintenance exempt: interior/exterior painting, papering, glazing of windows/doors, floor finishing, minor repairs to chimneys/stairs/porches/underpinning, and repairs to an existing roof not exceeding 33 percent of the roof area",
+        "Construction plans are not normally required at application for single-family homes <=5,000 sq ft and <=3 stories; field inspections verify Building, Electrical, Plumbing, Energy, and Gas/Mechanical compliance"
+      ],
+      "prohibited_areas": [
+        "Properties served by a private septic tank and overflow require Metropolitan Health Department approval before residential building permit issuance; Historical Zoning and Public Works approvals may also apply"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "nashville_tn_residential_permits",
+          "quote": "Construct or install a swimming pool (below or above ground pools require a 48 inch high barrier or fence around the pool."
+        },
+        {
+          "source_id": "nashville_tn_residential_permits",
+          "quote": "Install siding, roofing, fireplaces or solar panels."
+        },
+        {
+          "source_id": "nashville_tn_residential_permits",
+          "quote": "Normal maintenance repairs shall be defined as repairs to an existing building or structure, including but not limited to exterior and interior painting, papering, glazing of windows and doors, floor finishing, minor repairs to chimneys, stairs, porches, underpinning, and repairs to an existing roof not to exceed 33 percent of the roof area."
+        },
+        {
+          "source_id": "nashville_tn_residential_permits",
+          "quote": "A typical example of this is an applicant applying for a permit which is served by a private sewage disposal system (septic tank and overflow). This will require an approval from the Metropolitan Health Department prior to issuance of a permit that involves items 1-7, above."
+        }
+      ],
+      "source_urls": [
+        "https://www.nashville.gov/departments/codes/construction-and-permits/residential-building-permits"
+      ],
+      "capture_sha256s": {
+        "nashville_tn_residential_permits": "ef1b8734ff8d5442e48f1f642a585bb7ac91fa4a441cb43921f3c296e53df260"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with Metro Nashville & Davidson County Department of Codes & Building Safety. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "wv-charleston__building-department-permits-and-demolition",
+      "city": "Charleston",
+      "state": "WV",
+      "county": "Kanawha",
+      "trade_slug": "kitchen-remodeler",
+      "pack_ids": [
+        "kitchen.renovation",
+        "bathroom.renovation",
+        "roof.replacement",
+        "siding.replacement",
+        "windows_and_doors.replacement",
+        "fence.installation",
+        "concrete.installation",
+        "electrical_panel.replacement",
+        "plumbing.replacement",
+        "hvac.replacement"
+      ],
+      "local_building_department": "City of Charleston Building Department",
+      "ordinance_or_packet": "City of Charleston Building Department: How to Obtain Permits Guide",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "City of Charleston requires permits prior to starting construction work, issuing residential permits for new construction, remodeling, additions, repairs, maintenance, fences, roofs, replacement windows, siding, retaining walls, driveways, accessory structures, plumbing, electrical, HVAC, and right-of-way excavations—with all demolition permits requiring an asbestos report and storm/sewer lateral capping details (informational summary—verify current local rules directly with Charleston Building Department).",
+        "es": "La Ciudad de Charleston exige permisos antes de iniciar obras de construcción, emitiendo permisos residenciales para obra nueva, remodelaciones, ampliaciones, reparaciones, cercas, techos, ventanas de reemplazo, revestimiento, muros de contención, accesos vehiculares, estructuras accesorias, plomería, electricidad, HVAC y excavaciones en vía pública; todo permiso de demolición exige informe de asbesto y detalle de taponamiento de descargas pluviales y sanitarias (confirme reglas vigentes directamente con Charleston Building Department)."
+      },
+      "submittal_checklist": [
+        "Submit permit applications to the Permit Coordinator, City of Charleston Building Department (915 Quarrier St Suite 5) prior to starting work",
+        "Obtain separate Electrical, Plumbing, or HVAC trade permits where applicable and schedule all required inspections through final inspection",
+        "Include an asbestos report and storm/sewer lateral location and capping details for any demolition permit"
+      ],
+      "technical_rules": [
+        "Permits issued before work begins for new construction, remodeling, additions, repairs, fences, roofs, replacement windows, siding, retaining walls, driveways, accessory structures, plumbing, electrical, HVAC, and right-of-way excavations",
+        "Demolition permits require an asbestos report plus location and capping information for storm and sewer laterals",
+        "All required inspections, including final inspection, must be completed"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "charleston_wv_building_permits",
+          "quote": "All construction work in the City of Charleston requires a permit to be obtained before work begins."
+        },
+        {
+          "source_id": "charleston_wv_building_permits",
+          "quote": "The City of Charleston Building Department issues permits for residential and commercial new construction, remodeling, additions, repairs, maintenance, fences, roofs, replacement windows, siding, retaining walls, driveways, accessory structures, sign installation, tanks and pumps, plumbing, electrical, HVAC, and permits for excavations in city right-of-way."
+        },
+        {
+          "source_id": "charleston_wv_building_permits",
+          "quote": "All demolition permits require an asbestos report and information on location and capping of storm and sewer lateral(s)."
+        }
+      ],
+      "source_urls": [
+        "https://www.charlestonwv.gov/government/city-departments/building-commission/permits"
+      ],
+      "capture_sha256s": {
+        "charleston_wv_building_permits": "20a839565ff33ba925ef3fdb5a07ef15e3f4f7e6683aa84d1649541a4d7fd83f"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Charleston Building Department. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "wy-casper__building-permit-requirements-and-exemptions",
+      "city": "Casper",
+      "state": "WY",
+      "county": "Natrona",
+      "trade_slug": "fence-contractor",
+      "pack_ids": [
+        "fence.installation",
+        "deck.installation",
+        "concrete.installation",
+        "kitchen.renovation",
+        "bathroom.renovation",
+        "electrical_panel.replacement",
+        "plumbing.replacement",
+        "hvac.replacement",
+        "flooring.installation"
+      ],
+      "local_building_department": "City of Casper Building Inspection Division",
+      "ordinance_or_packet": "City of Casper Building Inspection Division: Permit Information & Exemptions",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "City of Casper requires building permits (valid for 180 days; submitted via CSS Portal, with plot plans and construction drawings for exterior decks, additions, and accessory structures) for new construction, additions, remodels, alterations, and repairs—while exempting unheated detached sheds <120 sq ft and fences <=6 ft from a building permit (a free Fence/Shed permit is still required), retaining walls <=4 ft (with soil/5-ft structure clearance), flatwork <=30 inches above grade, and painting/flooring/trim work (informational summary—verify current local rules directly with Casper Building Inspection Division).",
+        "es": "La Ciudad de Casper exige permisos de construcción (vigentes 180 días, tramitados en el portal CSS con plano de lote y planos constructivos para tarimas, ampliaciones y estructuras accesorias) para obra nueva, remodelaciones y reparaciones; exime del permiso de construcción cobertizos sin calefacción <120 pies cuadrados y cercas <=6 pies (pero aún exige un permiso gratuito de Fence/Shed), muros <=4 pies, banquetas/accesos <=30 pulgadas y pintura/pisos/molduras (confirme reglas vigentes directamente con Casper Building Inspection Division)."
+      },
+      "submittal_checklist": [
+        "Submit permit and inspection requests through the City of Casper Building Inspection Division CSS Portal",
+        "Include a plot plan and construction drawings for all exterior work such as decks, additions, or accessory structures",
+        "Pull a free Fence/Shed permit even for building-permit-exempt fences <=6 ft or detached unheated sheds <120 sq ft, and commence work within the 180-day validity window"
+      ],
+      "technical_rules": [
+        "Exterior work (decks, additions, accessory structures) requires a plot plan plus construction drawings; issued permits are valid for 180 days",
+        "Exempt from building permit (free Fence/Shed permit still required): one-story unheated detached sheds/playhouses <120 sq ft and fences <=6 ft high",
+        "Exempt from building permit: retaining walls <=4 ft from bottom of footing (soil within 4 ft at/below wall height and no structures within 5 ft), flatwork landings/walks/driveways <=30 inches above grade not over a basement/story, and painting/papering/flooring/trim finish work"
+      ],
+      "prohibited_areas": [
+        "Retaining walls <=4 ft lose exemption if soil within 4 ft exceeds wall height or another structure sits within 5 ft; contact Planning/Zoning to verify zoning compliance"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "casper_wy_permit_requirements",
+          "quote": "All exterior work such as decks, additions, or accessory structures will require a plot plan as well as constructions drawings."
+        },
+        {
+          "source_id": "casper_wy_permit_requirements",
+          "quote": "Once issued, a permit is good for 180 days."
+        },
+        {
+          "source_id": "casper_wy_permit_requirements",
+          "quote": "One-story unheated detached accessory buildings used as tool and storage sheds, playhouses, etc., provided the area is under 120 square feet as measured at the maximum exterior wall dimension (a free Fence/Shed permit is still required)."
+        },
+        {
+          "source_id": "casper_wy_permit_requirements",
+          "quote": "Fences not over 6 feet high (although a free Fence/Shed permit is still required)."
+        },
+        {
+          "source_id": "casper_wy_permit_requirements",
+          "quote": "Painting, papering, flooring, trim work, and similar finish work."
+        }
+      ],
+      "source_urls": [
+        "https://www.casperwy.gov/services/building_and_inspections/permit_requirements.php"
+      ],
+      "capture_sha256s": {
+        "casper_wy_permit_requirements": "bc3d109dacfac7221cc0ac230019d28724a6881715462a8a13bec2d1f78627fc"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Casper Building Inspection Division. InstaBids does not check, verify, or require contractor licenses or insurance.",
       "license": "CC-BY-4.0"
     }
   ]

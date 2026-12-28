@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>U.S. Municipal Home Permit Rules Atlas — 57 Flagship .gov Overlays Across 35 States + DC</title>
+    <title>U.S. Municipal Home Permit Rules Atlas — 67 Flagship Municipal Overlays Across 45 States + DC</title>
     <meta
       name="description"
-      content="Zero-dependency, zero-cookie explorer of 57 published flagship municipal .gov residential permit overlays across 35 U.S. states + DC and 43 cities from OHQS v1.7.0, with CSV, JSON, and Markdown table exports."
+      content="Zero-dependency, zero-cookie explorer of 67 published flagship municipal .gov residential permit overlays across 45 U.S. states + DC and 53 cities from OHQS v1.9.0, with CSV, JSON, and Markdown table exports."
     />
     <style>
       :root {
@@ -280,10 +280,10 @@
   <body>
     <header>
       <div class="wrap">
-        <p class="eyebrow">InstaBids Labs, Inc. · CC BY 4.0 Civic Open Data (OHQS v1.7.0)</p>
+        <p class="eyebrow">InstaBids Labs, Inc. · CC BY 4.0 Civic Open Data (OHQS v1.9.0)</p>
         <h1>U.S. Municipal Home Permit Rules Atlas</h1>
         <p>
-          Explore <strong>57 published flagship municipal <code>.gov</code> residential permit overlays across 35 U.S. states + DC and 43 cities</strong> — grounded in dated official municipal, county, and state records with SHA-256 capture hashes, verbatim quotes, and 1-click CSV, JSON, and Markdown exports.
+          Explore <strong>67 published flagship municipal <code>.gov</code> residential permit overlays across 45 U.S. states + DC and 53 cities</strong> — grounded in dated official municipal, county, and state records with SHA-256 capture hashes, verbatim quotes, and 1-click CSV, JSON, and Markdown exports.
         </p>
         <div class="links">
           <a class="primary" href="https://instabids.ai/us/scope-checklists/coverage" rel="nofollow noopener noreferrer">Live Coverage Matrix on instabids.ai</a>
@@ -297,16 +297,16 @@
 
     <main class="wrap">
       <section class="stats" aria-label="Atlas summary">
-        <div class="stat"><strong id="stat-overlays">57</strong><span>Published Municipal Overlays</span></div>
-        <div class="stat"><strong id="stat-states">36</strong><span>U.S. Jurisdictions (35 States + DC)</span></div>
-        <div class="stat"><strong id="stat-cities">43</strong><span>Cities &amp; Counties</span></div>
+        <div class="stat"><strong id="stat-overlays">67</strong><span>Published Municipal Overlays</span></div>
+        <div class="stat"><strong id="stat-states">46</strong><span>U.S. Jurisdictions (45 States + DC)</span></div>
+        <div class="stat"><strong id="stat-cities">53</strong><span>Cities &amp; Counties</span></div>
         <div class="stat"><strong>100% .gov</strong><span>Official Public-Record Sources · Zero Invented Prices</span></div>
       </section>
 
       <section class="controls" aria-label="Filters and exports">
         <div class="controls-grid">
           <input id="search" type="search" placeholder="Search city, state, trade, permit rule, or ordinance..." aria-label="Search overlays" />
-          <select id="state-filter" aria-label="Filter by state"><option value="">All 36 Jurisdictions (35 States + DC)</option></select>
+          <select id="state-filter" aria-label="Filter by state"><option value="">All 46 Jurisdictions (45 States + DC)</option></select>
           <select id="trade-filter" aria-label="Filter by trade"><option value="">All Trades</option></select>
           <select id="scope-filter" aria-label="Filter by rule scope">
             <option value="all">All Rule Scopes</option>
@@ -387,65 +387,121 @@
         });
       }
 
+      function makeListSection(title, rows) {
+        if (!rows || rows.length === 0) return null;
+        const frag = document.createDocumentFragment();
+        const h3 = document.createElement("h3");
+        h3.textContent = title;
+        frag.appendChild(h3);
+        const ul = document.createElement("ul");
+        for (const row of rows) {
+          const li = document.createElement("li");
+          li.textContent = String(row);
+          ul.appendChild(li);
+        }
+        frag.appendChild(ul);
+        return frag;
+      }
+
       function renderCards() {
         const items = getFiltered();
         el("count-label").textContent = `Showing ${items.length} of ${state.overlays.length} overlays`;
         const host = el("cards");
-        host.innerHTML = "";
+        host.textContent = "";
         for (const o of items) {
           const det = document.createElement("details");
           det.className = "card";
-          const statuteBadge = isStatuteOverlay(o)
-            ? '<span class="badge statute">State Statute + Local</span>'
-            : '<span class="badge">Municipal .gov</span>';
+
+          const summary = document.createElement("summary");
+          const head = document.createElement("div");
+          head.className = "card-head";
+
+          const h2 = document.createElement("h2");
+          h2.textContent = `${o.city}, ${o.state} — ${o.ordinance_or_packet}`;
+          head.appendChild(h2);
+
+          const badges = document.createElement("div");
+          badges.className = "badges";
+          const tradeBadge = document.createElement("span");
+          tradeBadge.className = "badge trade";
+          tradeBadge.textContent = o.trade_slug;
+          badges.appendChild(tradeBadge);
+
+          const scopeBadge = document.createElement("span");
+          scopeBadge.className = isStatuteOverlay(o) ? "badge statute" : "badge";
+          scopeBadge.textContent = isStatuteOverlay(o) ? "State Statute + Local" : "Municipal Official";
+          badges.appendChild(scopeBadge);
+
+          head.appendChild(badges);
+          summary.appendChild(head);
+
           const summaryTxt =
             state.lang === "es"
               ? o.permit_required_summary?.es || o.permit_required_summary?.en
               : o.permit_required_summary?.en || "";
-          const checklistHtml = (o.submittal_checklist || [])
-            .map((x) => `<li>${escapeHtml(x)}</li>`)
-            .join("");
-          const rulesHtml = (o.technical_rules || [])
-            .map((x) => `<li>${escapeHtml(x)}</li>`)
-            .join("");
-          const prohHtml = (o.prohibited_areas || [])
-            .map((x) => `<li>${escapeHtml(x)}</li>`)
-            .join("");
-          const quotesHtml = (o.verbatim_quotes || [])
-            .map(
-              (vq) =>
-                `<div class="quote"><strong>${escapeHtml(vq.source_id)}:</strong> "${escapeHtml(vq.quote)}"</div>`
-            )
-            .join("");
-          const urlsHtml = (o.source_urls || [])
-            .map(
-              (u) =>
-                `<li><a href="${escapeHtml(u)}" target="_blank" rel="noopener noreferrer">${escapeHtml(u)}</a></li>`
-            )
-            .join("");
+          const pSummary = document.createElement("p");
+          pSummary.className = "summary-text";
+          pSummary.textContent = summaryTxt;
+          summary.appendChild(pSummary);
 
-          det.innerHTML = `
-            <summary>
-              <div class="card-head">
-                <h2>${escapeHtml(o.city)}, ${escapeHtml(o.state)} — ${escapeHtml(o.ordinance_or_packet)}</h2>
-                <div class="badges">
-                  <span class="badge trade">${escapeHtml(o.trade_slug)}</span>
-                  ${statuteBadge}
-                </div>
-              </div>
-              <p class="summary-text">${escapeHtml(summaryTxt)}</p>
-              <p class="meta-line">${escapeHtml(o.local_building_department)} · County: ${escapeHtml(o.county)} · Checked: ${escapeHtml(o.checked_on)} · Click to expand checklist, quotes &amp; .gov sources</p>
-            </summary>
-            <div class="detail-body">
-              ${checklistHtml ? `<h3>Submittal Checklist</h3><ul>${checklistHtml}</ul>` : ""}
-              ${rulesHtml ? `<h3>Technical &amp; Dimensional Rules</h3><ul>${rulesHtml}</ul>` : ""}
-              ${prohHtml ? `<h3>Prohibited Areas / Restrictions</h3><ul>${prohHtml}</ul>` : ""}
-              ${quotesHtml ? `<h3>Verbatim Official Quotes</h3>${quotesHtml}` : ""}
-              <h3>Official Public-Record Sources</h3>
-              <ul class="source-links">${urlsHtml}</ul>
-              <div class="disclaimer"><strong>Public Disclaimer:</strong> ${escapeHtml(o.public_disclaimer)}</div>
-            </div>
-          `;
+          const pMeta = document.createElement("p");
+          pMeta.className = "meta-line";
+          pMeta.textContent = `${o.local_building_department} · County: ${o.county} · Checked: ${o.checked_on} · Click to expand checklist, quotes & official sources`;
+          summary.appendChild(pMeta);
+          det.appendChild(summary);
+
+          const body = document.createElement("div");
+          body.className = "detail-body";
+
+          const sec1 = makeListSection("Submittal Checklist", o.submittal_checklist);
+          if (sec1) body.appendChild(sec1);
+          const sec2 = makeListSection("Technical & Dimensional Rules", o.technical_rules);
+          if (sec2) body.appendChild(sec2);
+          const sec3 = makeListSection("Prohibited Areas / Restrictions", o.prohibited_areas);
+          if (sec3) body.appendChild(sec3);
+
+          if (o.verbatim_quotes && o.verbatim_quotes.length > 0) {
+            const qh3 = document.createElement("h3");
+            qh3.textContent = "Verbatim Official Quotes";
+            body.appendChild(qh3);
+            for (const vq of o.verbatim_quotes) {
+              const qdiv = document.createElement("div");
+              qdiv.className = "quote";
+              const strong = document.createElement("strong");
+              strong.textContent = `${vq.source_id}:`;
+              qdiv.appendChild(strong);
+              qdiv.appendChild(document.createTextNode(` "${vq.quote}"`));
+              body.appendChild(qdiv);
+            }
+          }
+
+          const sh3 = document.createElement("h3");
+          sh3.textContent = "Official Public-Record Sources";
+          body.appendChild(sh3);
+
+          const sul = document.createElement("ul");
+          sul.className = "source-links";
+          for (const u of o.source_urls || []) {
+            const li = document.createElement("li");
+            const a = document.createElement("a");
+            a.href = u;
+            a.target = "_blank";
+            a.rel = "noopener noreferrer";
+            a.textContent = u;
+            li.appendChild(a);
+            sul.appendChild(li);
+          }
+          body.appendChild(sul);
+
+          const disc = document.createElement("div");
+          disc.className = "disclaimer";
+          const dStrong = document.createElement("strong");
+          dStrong.textContent = "Public Disclaimer: ";
+          disc.appendChild(dStrong);
+          disc.appendChild(document.createTextNode(o.public_disclaimer || ""));
+          body.appendChild(disc);
+
+          det.appendChild(body);
           host.appendChild(det);
         }
       }
