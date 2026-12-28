@@ -3,7 +3,7 @@
   "license": "CC-BY-4.0",
   "checked_on": "2026-12-28",
   "default_public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with your local building department. InstaBids does not check, verify, or require contractor licenses or insurance.",
-  "total_overlays": 67,
+  "total_overlays": 71,
   "overlays": [
     {
       "overlay_id": "fl-lighthouse-point__artificial-turf",
@@ -3731,6 +3731,249 @@
         "casper_wy_permit_requirements": "bc3d109dacfac7221cc0ac230019d28724a6881715462a8a13bec2d1f78627fc"
       },
       "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Casper Building Inspection Division. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "tx-houston__hvac-condensing-unit-and-mechanical-permit",
+      "city": "Houston",
+      "state": "TX",
+      "county": "Harris",
+      "trade_slug": "hvac",
+      "pack_ids": [
+        "hvac.replacement",
+        "hvac.repair"
+      ],
+      "local_building_department": "City of Houston Permitting Center",
+      "ordinance_or_packet": "City of Houston Permitting Center (HPWCODE1022): Condensing Unit Mechanical Permit (Houston Amendments to 2021 IBC Sec. 105)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "City of Houston requires a mechanical permit (HPWCODE1022) for installing, repairing, or replacing an HVAC condensing unit—processed online via iPermits (up to 1 hour processing, valid 180 days), with electronic plan upload via ProjectDox when scope requires plan review and mandatory on-site permit and inspection scheduling (informational summary—verify current local rules directly with Houston Permitting Center).",
+        "es": "La Ciudad de Houston exige un permiso mecánico (HPWCODE1022) para instalar, reparar o reemplazar unidades condensadoras de HVAC, tramitado en línea por iPermits (vigencia de 180 días), con carga electrónica de planos en ProjectDox cuando aplique revisión e inspección obligatoria en sitio (confirme reglas vigentes directamente con Houston Permitting Center)."
+      },
+      "submittal_checklist": [
+        "Complete the mechanical permit application online through the City of Houston iPermits portal (processing up to 1 hour; valid period 180 days)",
+        "If plan review applies to the project scope, upload drawings electronically to ProjectDox after payment and mark the task complete",
+        "Keep a copy of the issued permit and any authorized plans on site for required Houston Public Works Mechanical Inspection"
+      ],
+      "technical_rules": [
+        "Permit required for the installation, repair, or replacement of HVAC condensing units (mechanical refrigeration systems with power-driven compressors, condensers, and receivers)",
+        "Plan review may be required depending on scope; inspection is required; permit valid for 180 days",
+        "Keep issued permit and authorized plans on site for inspection; schedule via online portal or Interactive Response System"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "houston_tx_condensing_unit_permit",
+          "quote": "The City of Houston requires a permit for the installation, repair, or replacement of condensing units."
+        },
+        {
+          "source_id": "houston_tx_condensing_unit_permit",
+          "quote": "Plan review may be required depending on the scope of work."
+        },
+        {
+          "source_id": "houston_tx_condensing_unit_permit",
+          "quote": "Valid Period: 180 days"
+        },
+        {
+          "source_id": "houston_tx_condensing_unit_permit",
+          "quote": "Please keep a copy of the permit and the approved copy of the plans (if applicable) on-site for inspection."
+        }
+      ],
+      "source_urls": [
+        "https://www.houstonpermittingcenter.org/hpwcode1022"
+      ],
+      "capture_sha256s": {
+        "houston_tx_condensing_unit_permit": "daf5a9f4bc4bc59229e9507823a730d523bde1fe87e8706593c41f0bf32155bf"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Houston Permitting Center. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "tx-dallas__roofing-siding-windows-and-structural-permits",
+      "city": "Dallas",
+      "state": "TX",
+      "county": "Dallas",
+      "trade_slug": "roofer",
+      "pack_ids": [
+        "roof.replacement",
+        "roof.repair",
+        "siding.replacement",
+        "siding.repair",
+        "drywall.repair",
+        "windows_and_doors.replacement",
+        "electrical_panel.repair"
+      ],
+      "local_building_department": "City of Dallas Development Services (Building Inspection)",
+      "ordinance_or_packet": "City of Dallas Building Inspection: Roofing, Exterior Repair & Structural Permit Thresholds",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "City of Dallas Building Inspection does not require permits for temporary protective tarps, minor roofing or roof-vent repairs, or typical siding, sheetrock, and window repairs/replacements—while requiring an over-the-counter or online re-roof permit for replacing large roof areas or an entire roof (shingles and deck only) and a full building permit whenever structural roof joists, rafters, or wall sections are replaced (informational summary—verify current local rules directly with City of Dallas Building Inspection).",
+        "es": "La Inspección de Edificaciones de Dallas no exige permiso para lonas temporales, reparaciones menores de techo o ventilas ni reparaciones habituales de revestimiento, tablaroca o ventanas, pero sí exige permiso de retechado (en mostrador o en línea) al reemplazar áreas grandes o el techo completo y permiso completo de construcción cuando se reemplazan vigas, cabrios o muros estructurales (confirme reglas vigentes directamente con Dallas Building Inspection)."
+      },
+      "submittal_checklist": [
+        "Obtain a Re-Roof Permit over the counter at Dallas Building Inspection district offices or online when replacing large roof areas or an entire roof (shingles and deck only)",
+        "Submit a full Building Permit application (via Oak Cliff Municipal Center or online electronic plan review) whenever structural roof joists, rafters, or wall sections are replaced",
+        "Coordinate electrical permits and utility power release whenever storm or water damage affects electrical service or interior panels"
+      ],
+      "technical_rules": [
+        "No permit required: temporary protective tarps, minor repairs to roofing or roof vents, and typical replacement/repair of damaged siding, sheetrock, or windows without structural changes",
+        "Re-roof permit required: replacing large areas of a roof or an entire roof (damage to shingles and deck only)",
+        "Building permit required: replacing structural members such as roof joists, rafters, and wall sections (plus electrical permit if electrical systems are affected)"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "dallas_tx_storm_damage_repair_permits",
+          "quote": "No permit is required for temporary measures such as tarps to protect from additional water damage"
+        },
+        {
+          "source_id": "dallas_tx_storm_damage_repair_permits",
+          "quote": "Replacing and repairing damaged siding, sheetrock or windows typically does not require a permit. Minor repairs to roofing or roof vents do not require a permit."
+        },
+        {
+          "source_id": "dallas_tx_storm_damage_repair_permits",
+          "quote": "Replacing large areas of a roof or an entire roof would require a re-roof permit."
+        },
+        {
+          "source_id": "dallas_tx_storm_damage_repair_permits",
+          "quote": "Replacing structural members such as roof joists, rafters and wall sections will require a building permit."
+        }
+      ],
+      "source_urls": [
+        "https://dallascityhall.com/departments/sustainabledevelopment/Pages/storm_damage_repair_info.aspx"
+      ],
+      "capture_sha256s": {
+        "dallas_tx_storm_damage_repair_permits": "26d6cd65e807197520eac1ead0ceed21e47c5ffaf45691d85fb8b71e7ed43036"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Dallas Development Services (Building Inspection). InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "fl-jacksonville__residential-building-plumbing-and-mechanical-exemptions",
+      "city": "Jacksonville",
+      "state": "FL",
+      "county": "Duval",
+      "trade_slug": "plumber",
+      "pack_ids": [
+        "plumbing.repair",
+        "plumbing.replacement",
+        "hvac.repair",
+        "hvac.replacement",
+        "water_heater.replacement",
+        "roof.replacement",
+        "concrete.installation",
+        "septic_system.repair"
+      ],
+      "local_building_department": "City of Jacksonville Building Inspection Division",
+      "ordinance_or_packet": "City of Jacksonville Building Inspection Division: Residential Permitting & Non-Commercial Exemptions (FBC Sec. 105.1)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "City of Jacksonville requires permits before regulated residential building, roofing, electrical, plumbing, gas, or mechanical work (requiring 2 plan sets, 3 energy/Manual J sets for new heated/cooled space, septic approval where applicable, and 2 FEMA Elevation Certificates in flood zones)—while exempting patio slabs, faucet swaps after the stop (excluding water heaters!), leak stops, drain clearing without pipe/valve rearrangement, portable HVAC units, and single-equipment part replacements (informational summary—verify current local rules directly with Jacksonville Building Inspection Division).",
+        "es": "La Ciudad de Jacksonville exige permisos antes de obras residenciales reguladas de construcción, techado, electricidad, plomería, gas o mecánica (con 2 juegos de planos, cálculos de energía/Manual J para espacios climatizados y 2 Certificados de Elevación FEMA en zonas de inundación), pero exime losas de patio, cambio de llaves después de la válvula (excluyendo calentadores de agua), reparación de fugas, destape de drenajes sin alterar tubería y reemplazo de piezas dentro de un mismo equipo mecánico (confirme reglas vigentes directamente con Jacksonville Building Inspection Division)."
+      },
+      "submittal_checklist": [
+        "Submit Building Permit Application with 2 sets of architectural plans, scaled site plan/survey, truss engineering as needed, and 3 sets of energy calculations + Manual J for new heated/cooled space",
+        "Obtain JEA water/sewer release or septic tank construction permit/re-certification, plus 2 FEMA Elevation Certificates if located in a special flood hazard area (any flood zone other than X)",
+        "Post the issued permit visibly from the street and pass all required inspections (the city does not inspect cosmetic paint, carpet, or wallpaper)"
+      ],
+      "technical_rules": [
+        "Permit-exempt work: patio slabs (building); replacing plumbing faucets after the stop EXCLUDING water heaters, stopping leaks, and clearing drain stoppages without replacing/rearranging valves, pipes, or fixtures (plumbing); portable HVAC equipment and replacing parts within a single piece of equipment (mechanical)",
+        "Water heaters are explicitly NOT exempt from Jacksonville plumbing permits",
+        "Floodplain rule: special flood hazard areas (non-Zone X) require 2 surveyor-prepared FEMA Elevation Certificates (finished floor and completion)",
+        "Cosmetic items (paint, wallpaper, carpet, interior door hardware) are not inspected by the city"
+      ],
+      "prohibited_areas": [
+        "Any work within a City right-of-way or easement requires a separate Right-of-Way permit; special flood hazard areas require 2 FEMA Elevation Certificates"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "jacksonville_fl_residential_permits",
+          "quote": "Replacement of plumbing faucets after the stop, excluding water heaters"
+        },
+        {
+          "source_id": "jacksonville_fl_residential_permits",
+          "quote": "Clear drain stoppages, provided such repairs do not involve or require the replacement or rearrangement of valves, pipes, or fixtures."
+        },
+        {
+          "source_id": "jacksonville_fl_residential_permits",
+          "quote": "Replacement of any part within a single piece of equipment"
+        },
+        {
+          "source_id": "jacksonville_fl_residential_permits",
+          "quote": "The city does not inspect cosmetic items, i.e., paint, wallpaper, carpet, interior door hardware, etc."
+        }
+      ],
+      "source_urls": [
+        "https://www.jacksonville.gov/departments/public-works/building-inspection-division/commercial-permits/residential-permits"
+      ],
+      "capture_sha256s": {
+        "jacksonville_fl_residential_permits": "50ba6acc49eb4e6912de67ea2eadce9eddadefbf6f57b7ad120460ab6caec726"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Jacksonville Building Inspection Division. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "co-denver__quick-permits-electrical-hvac-solar-and-landmarks",
+      "city": "Denver",
+      "state": "CO",
+      "county": "Denver",
+      "trade_slug": "electrical-panel-upgrade",
+      "pack_ids": [
+        "electrical_panel.replacement",
+        "electrical_panel.repair",
+        "ev_charger.installation",
+        "residential_solar.installation",
+        "hvac.replacement",
+        "water_heater.replacement",
+        "plumbing.replacement",
+        "roof.replacement",
+        "chimney.repair"
+      ],
+      "local_building_department": "City and County of Denver Community Planning & Development",
+      "ordinance_or_packet": "City and County of Denver Community Planning & Development: Residential Quick Permits (Electrical, Mechanical, Boiler/AC & Landmarks)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "City and County of Denver issues no-plan-review Quick Permits via E-Permits for single-family/duplex trade scopes including electrical panels/subpanels, EV chargers, and Solar PV <10 kW DC / ESS (single-phase service <=400A), residential A/C, furnaces, ductwork, gas piping, water heaters, and prefab gas fireplaces—excluding structural work and >400A services, requiring an issued RESCON permit first for new buildings/additions (not existing-home repair/replace), and requiring Landmark Preservation COA review for all exterior/roof permits in historic districts (informational summary—verify current local rules directly with Denver CPD).",
+        "es": "La Ciudad y Condado de Denver emite permisos rápidos sin revisión de planos (Quick Permits) en E-Permits para viviendas unifamiliares/dúplex en electricidad <=400A monofásica (tableros, cargadores EV, solar PV <10 kW DC), aire acondicionado, calefacción, ductos, gas, calentadores y chimeneas de gas—excluyendo obra estructural y servicios >400A, exigiendo permiso RESCON previo en ampliaciones/obra nueva y revisión de Preservación Histórica (COA) en techos o exteriores en distritos históricos (confirme reglas vigentes directamente con Denver CPD)."
+      },
+      "submittal_checklist": [
+        "Apply online via Denver E-Permits Quick Permits for qualifying existing-home Repair/Replace or Alteration electrical, mechanical, boiler/AC, or plumbing scopes (no plan review required)",
+        "For new buildings or additions on single-family/duplex/IRC townhomes, link the trade Quick Permit to an already-issued Residential Construction Permit (YYYY-RESCON-XXXXXXX)",
+        "If the home is an individual landmark or inside a Denver historic district, submit the Landmark quick-review checklist, street/work-area photos, and product cut sheets for COA approval before roof or exterior trade work"
+      ],
+      "technical_rules": [
+        "Electrical Quick Permits (1-2 family): single-phase service <=400 Amps only—covers service upgrades, new/replacement panels and subpanels, EV chargers, GFCI outlets, wiring, Solar PV <10 kW DC + ESS (via SolarAPP+); services >400 Amps or PV >10 kW with ESS require stamped engineered plans",
+        "Mechanical & Boiler/AC Quick Permits (1-2 family): residential A/C, forced-air heating, ductwork, gas piping, water heaters, boilers, radiant heating, and prefab metal/gas fireplaces",
+        "Structural work CANNOT be permitted as a Quick Permit; Landmark Preservation must review all roof permits and exterior quick permits on landmarks or in historic districts"
+      ],
+      "prohibited_areas": [
+        "Individual landmarks and buildings inside Denver historic districts require Landmark Preservation review and Certificate of Appropriateness (COA) for all roof permits and exterior quick permits"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "denver_co_quick_permits",
+          "quote": "Most projects CANNOT be permitted as a quick permit, including structural work."
+        },
+        {
+          "source_id": "denver_co_quick_permits",
+          "quote": "The following electrical work can be issued as a quick permit only if the utility service is rated 400 Amps or less. Applies only to single-phase services, not three-phase services."
+        },
+        {
+          "source_id": "denver_co_quick_permits",
+          "quote": "Landmark Preservation must review all applications for roof permits and any other quick permits involving exterior work on an individual landmark or a building within a historic district."
+        },
+        {
+          "source_id": "denver_co_quick_permits",
+          "quote": "Residential Trade Quick Permit applications for new buildings and additions now require an issued Residential Construction Permit to proceed. This applies to single-family, duplex, and IRC townhomes."
+        }
+      ],
+      "source_urls": [
+        "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Community-Planning-and-Development/Plan-Review-Permits-and-Inspections/Quick-Permits"
+      ],
+      "capture_sha256s": {
+        "denver_co_quick_permits": "fd49b13003d9b347f91c99785728a6446c54532d1fca8bdcba3852f24340e7d4"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City and County of Denver Community Planning & Development. InstaBids does not check, verify, or require contractor licenses or insurance.",
       "license": "CC-BY-4.0"
     }
   ]

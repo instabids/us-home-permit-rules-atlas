@@ -8,7 +8,14 @@ from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 HELD_STATES = {"UT", "NJ", "CT", "RI", "ID"}
-EXCLUDED_OVERLAYS: set[str] = set()
+EXCLUDED_OVERLAYS = {
+    "az-phoenix__work-exempt-from-permit-building-and-electrical",
+    "ca-san-francisco__work-exempt-from-permit-interior-roof-and-exterior",
+    "fl-tampa__work-exempt-and-express-permits",
+    "mn-minneapolis__work-exempt-from-permit-exterior-and-interior",
+    "ca-sacramento__minor-permits-no-plans-required",
+    "fl-orlando__residential-permitting-plans-and-product-approvals",
+}
 
 
 def main() -> int:
@@ -22,11 +29,11 @@ def main() -> int:
 
     doc = json.loads(ov_raw)
     overlays = doc["overlays"]
-    assert doc["total_overlays"] == 67 and len(overlays) == 67
+    assert doc["total_overlays"] == 71 and len(overlays) == 71
     states = {o["state"] for o in overlays}
     cities = {(o["city"], o["state"]) for o in overlays}
     assert len(states) == 46 and "DC" in states and not (states & HELD_STATES), f"Unexpected jurisdictions: {states}"
-    assert len(cities) == 53, f"Expected 53 cities, got {len(cities)}"
+    assert len(cities) == 57, f"Expected 57 cities, got {len(cities)}"
     assert not ({o["overlay_id"] for o in overlays} & EXCLUDED_OVERLAYS), "Excluded overlay present"
 
     for o in overlays:
@@ -38,7 +45,7 @@ def main() -> int:
             p = urlparse(u)
             host = (p.hostname or "").lower()
             assert p.scheme == "https" and (
-                host.endswith(".gov") or host.endswith(".fl.us") or host in {"flrules.org", "www.davenportiowa.com"}
+                host.endswith(".gov") or host.endswith(".fl.us") or host in {"flrules.org", "www.davenportiowa.com", "www.houstonpermittingcenter.org", "dallascityhall.com", "www.denvergov.org"}
             ), f"Non-official source URL: {u}"
 
     html = html_path.read_text(encoding="utf-8")
